@@ -1,7 +1,9 @@
 @echo off
+REM ============================================================
 REM update_home_full.bat
-REM Schedule: 06:30 daily (Task Scheduler)
-REM Action: News + Economist + generate HTML + push
+REM 実行タイミング: 06:30 daily (Task Scheduler)
+REM 処理内容: ニュース + Economist + Type B/C home 生成 + push + Pages デプロイ
+REM ============================================================
 set BASE=C:\Users\shondo\Desktop\agent_project
 set PYTHON=%BASE%\venv\Scripts\python.exe
 set PYTHONUTF8=1
@@ -12,10 +14,41 @@ if "%TODAY%"=="" set TODAY=00000000
 set LOGFILE=%BASE%\logs\home_full_%TODAY%.log
 
 echo [%date% %time%] START: News + Economist >> "%LOGFILE%"
-"%PYTHON%" "%BASE%\update_home.py" --with-economist >> "%LOGFILE%" 2>&1
+"%PYTHON%" "%BASE%\update_home.py" --with-economist --no-generate >> "%LOGFILE%" 2>&1
 if %ERRORLEVEL% NEQ 0 (
-    echo [%date% %time%] FAILED ERRORLEVEL=%ERRORLEVEL% >> "%LOGFILE%"
+    echo [%date% %time%] update_home.py FAILED ERRORLEVEL=%ERRORLEVEL% >> "%LOGFILE%"
 ) else (
-    echo [%date% %time%] DONE >> "%LOGFILE%"
+    echo [%date% %time%] update_home.py DONE >> "%LOGFILE%"
 )
+
+echo [%date% %time%] Type B home 生成中... >> "%LOGFILE%"
+"%PYTHON%" "%BASE%\generate_en_home.py" >> "%LOGFILE%" 2>&1
+if %ERRORLEVEL% NEQ 0 echo [%date% %time%] generate_en_home.py FAILED ERRORLEVEL=%ERRORLEVEL% >> "%LOGFILE%"
+
+echo [%date% %time%] Type C home 生成中... >> "%LOGFILE%"
+"%PYTHON%" "%BASE%\update_type_c.py" --only home --no-push >> "%LOGFILE%" 2>&1
+if %ERRORLEVEL% NEQ 0 echo [%date% %time%] update_type_c.py FAILED ERRORLEVEL=%ERRORLEVEL% >> "%LOGFILE%"
+
+echo [%date% %time%] Git push 中... >> "%LOGFILE%"
+cd /d "%BASE%"
+git add docs/ >> "%LOGFILE%" 2>&1
+git diff --staged --quiet
+if %ERRORLEVEL% EQU 0 (
+    echo [%date% %time%] 変更なし。スキップします。 >> "%LOGFILE%"
+) else (
+    git commit -m "Home update (full): %date% %time%" >> "%LOGFILE%" 2>&1
+    git push >> "%LOGFILE%" 2>&1
+    if %ERRORLEVEL% NEQ 0 (
+        echo [%date% %time%] push 失敗。merge でリトライ中... >> "%LOGFILE%"
+        git fetch origin main >> "%LOGFILE%" 2>&1
+        git merge -X ours origin/main --no-edit >> "%LOGFILE%" 2>&1
+        git push >> "%LOGFILE%" 2>&1
+    )
+    echo [%date% %time%] Push 完了 >> "%LOGFILE%"
+)
+
+echo [%date% %time%] GitHub Pages デプロイトリガー... >> "%LOGFILE%"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%BASE%\scripts\trigger_deploy.ps1" >> "%LOGFILE%" 2>&1
+
+echo [%date% %time%] DONE >> "%LOGFILE%"
 exit /b 0
