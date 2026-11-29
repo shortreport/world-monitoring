@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 06:40:01",
+  "generated_at": "2026-11-29 23:00:37",
   "themes": [
     {
       "id": "iaa",
@@ -8,8 +8,18 @@
       "description": "欧州委員会・欧州議会の審議動向、EU要人発言、欧州メディア論調を追跡",
       "color": "#003F8A",
       "icon": "🇪🇺",
-      "last_checked": "2026-11-29 06:39:10",
+      "last_checked": "2026-11-29 22:59:40",
       "items": [
+        {
+          "uid": "6dc089fb3382",
+          "date": "2026-10-01",
+          "title": "The EU Industrial Accelerator Act: Impacts On Renewable Energy Auctions, Public Procurement And FDI - Legal 500",
+          "summary": "欧州産業加速法案（IAA）は、再生可能エネルギー入札、公共調達、外国直接投資（FDI）に影響を与え、EU産業の競争力強化と戦略的自律性の確保を目指す包括的な規制枠組みである。同法案を通じてEUは再生可能エネルギー産業の育成、公共調達における域内企業の優遇、戦略的産業への投資審査を強化する。",
+          "source": "EU産業政策",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNa0VkX3pkQXdyZHZVRGRHcDJXcXB6MHljMkRuVnF4eFVvTkVGb3JHaXpVREtubkJDQVZvTWViZVZieHByaG01TF82cDRIWTRzX2R1MXhEV1c4WkpOQnNXeHZ3amF5MlRhSk5QRTd2cmFKTFNidTZMUnpUYkRyalZDMHZNOTR0VEowMHk2ZjJlSVRFZnI3VVVLSzF0NHFGa3ZUMDJRbldZcjQxemtPZFprY3RHcjFpb1NLa0ZYeUpmVkFBTXpuMHVkbFZYNEsyM0xpQmxlSkxrLVZVRHhHa1NSTUdBNmtUVjlQYktGTnRDeGdBYlhRZ3RpUWNwcjZLWDQzY05fM1NR?oc=5",
+          "added_at": "2026-11-29 22:59:38"
+        },
         {
           "uid": "0e2d6d2bc807",
           "date": "2026-09-29",
@@ -1999,16 +2009,6 @@
           "source_type": "media",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3QlBlVHdYMTNLcjZNRTdVelVLMjFNc0xEcXdJdk1nQW5VUlVqYzU3M2VYT2lOT21Zd3N3RHNSMmZUQUdUOTBUcXVSOWdodHFZX201NVFLcmpPV2ZraDdHODZoNVBIT1BfUkk0?oc=5",
           "added_at": "2026-10-13 15:22:07"
-        },
-        {
-          "uid": "317c4374f1f1",
-          "date": "2026-10-13",
-          "title": "Strengthening Europe's Solar Manufacturing: The IAA Initiative - SolarQuarter",
-          "summary": "欧州産業加速法案（IAA）は欧州の太陽光発電製造業を強化するための取り組みであり、域内の製造能力拡大と産業競争力向上を目指しています。",
-          "source": "Google News",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb1hhcWdaN1FwWWVmNWF5eVVuWWQxenZESlE2cHFPcmxYeUpnRWs0aWxaemJsdm12OEZDLXd2Ymh5N2h2blR4bVVfQVNMY2JfRlAxRHhvRllGNl9RYXA3dXVTMEhYOVo1NzN4YldZZUo5Q3cta1hkQ0JhOXg4NVp0THpCb0lycExwZkNoRjUxLUdfMXptZjAta3VJQ3RkOWF3WEdnSDlnalotTDBma0VyXzhKclF3dGZYZmxKWnk1YndJN25XNkp0T1pIZE1ndw?oc=5",
-          "added_at": "2026-10-13 15:22:07"
         }
       ]
     },
@@ -2019,7 +2019,7 @@
       "description": "米議会審議・トランプ政権動向・業界団体意見・中国政府反応・メディア論調を追跡",
       "color": "#B22234",
       "icon": "🚗",
-      "last_checked": "2026-11-29 06:39:26",
+      "last_checked": "2026-11-29 22:59:48",
       "items": [
         {
           "uid": "55a688c74595",
@@ -4030,8 +4030,58 @@
       "description": "中国商務省・輸出規制動向、欧米政府・業界の対応、代替調達・備蓄政策を追跡",
       "color": "#1a6b3a",
       "icon": "⛏️",
-      "last_checked": "2026-11-29 06:39:46",
+      "last_checked": "2026-11-29 23:00:17",
       "items": [
+        {
+          "uid": "393245a54b90",
+          "date": "2026-09-07",
+          "title": "Critical Minerals Contest: Supply vs Demand in US–China Race - Egypt Oil & Gas",
+          "summary": "中国がレアアースを含む重要鉱物の供給を制限する戦略により、米国との競争で優位を保つ一方で、供給と需要のバランスを巡るグローバルな競争が激化している。日本を含む先進国は、中国への依存を減らすため代替供給源の確保と自国の鉱物資源開発を急務とされている。",
+          "source": "中国輸出規制",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakFPNDJGUFFfRVlNU09ocy1LeTUyMUdwaC1RcnRacGtFMEo2NU5FWURjN3lMOWVDMTY4VXZ4andUVWJkN19Ca3BKNnI0RUdPbUlNOFZnTXM1aFF1MnV2dXM1UnNwYi1FbEtVUHl4elg0TkdHelkwVXNwSU1ONUR3d3FkX0VlZFhNNUFiSm1ZYUlOZlNZdTZxdEln?oc=5",
+          "added_at": "2026-11-29 23:00:03"
+        },
+        {
+          "uid": "0f1beec9afc2",
+          "date": "2026-10-27",
+          "title": "What the Bipartisan American Affordability and Jobs Act Means for the U.S. Energy System - CGEP",
+          "summary": "申し訳ございませんが、提供いただいたテキストには実際の記事の具体的な内容が含まれておらず、タイトルのみのため、「中国レアアース輸出管理」との関連性を判断して要約することができません。記事本文の提供をお願いいたします。",
+          "source": "米議会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmxlQmhwOHJXbkoxbzhBdGJqZ1JGTEIxbFk1WWswbWdjaEpmRktTYWRBRVk3QXoxTWdaaFRYVnJyWVpsTXY0UGNwSjNHUXQ0M2RFZGFleXJkanJ6Y3J4SVBYQzdGcG1SMHJ6dnZIRXl4MW1GYV9OUnZWQ3pqNFhWRUVteFJsLTBuUHBTNWhJc29NVUxSVmI0c20zWW8xbWZod3NGcXZ5Vm11Slo2X0ktUUwwWjlrYU9FbjJ5Mld3WDN2MnJPbnhCRk9sR2hZS0xLbEdQZzl3?oc=5",
+          "added_at": "2026-11-29 23:00:03"
+        },
+        {
+          "uid": "22e634d6f963",
+          "date": "2026-10-14",
+          "title": "US races to build rare earth supply chain as China tightens controls - VOA - Voice of America English News",
+          "summary": "中国がレアアース輸出管理を厳格化する中、米国は中国への依存を減らすため国内のレアアース産業チェーン構築を急速に進めている。これは米国のエネルギー安全保障とサプライチェーン脱中国化の重要な取り組みである。",
+          "source": "米閣僚発言",
+          "source_type": "politician",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzkwN0ttYUZRZnNvV2VfdVlqWlVRSTk0eVhKYm42VFYwX1VvNEQ5d1VUSWd6U0VCZXlkMXpCcWlTOFBuX25CbHJyTThjbnZ1WkVwdVNKa3dJS2YwVnVoZ2ZYNUlnTE9ZLUpMYS1sNGdtWVlKc2pldy1WMUpTTTJCV2VOaU1pNm0wZnY2R0ZkTE5EWWlZRTZGMTduOHE5TXY2WWdseURTSzE3ZlExaU43d3VMbWNNOEXSAboBQVVfeXFMUEZtWEYtREZYX0ZMdU14YldBenBHaXAxOWpaLUhvU1RIOG9ReTcwMFBFM3NjOVRaT0hsazhJWHhlZjk1b09zOE5BRXVjVnpXbjRwWDdDLV9EOFR4UWZMLThkUHlIUFlRLWh1N2FjUDB3Sjc0UjhsUllxYlBfUGxIVy16LWhhcHpPSTFPUnBRVzBxT25Zdm5TcHVudWxhaVRpLUlRUjhwUEZYeGdZYjhWOTVKbkw2bC13VkdR?oc=5",
+          "added_at": "2026-11-29 23:00:03"
+        },
+        {
+          "uid": "cc0293f5b5d7",
+          "date": "2026-09-20",
+          "title": "China’s stranglehold on rare earths must be ended, says hopeful supplier to EU - The Guardian",
+          "summary": "中国がレアアース市場の90%近くを支配する中、EUへのレアアース供給を目指す企業が中国の独占状態の解消を主張している。西側諸国がサプライチェーンの多様化と自給能力の強化を通じて、中国の戦略的支配から脱却する必要性が指摘されている。",
+          "source": "欧米メディア",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjM1QTJCUV8yVW85VFU5cEwtYnJaN2pzb3Iwdzl5UHFUWVMzYm54MmxxV0hHNnEwYmxxUjRyX0w3WHhtMU1BMkZTMFZKaWZxajJWelFYTWhldmhPQW03RVJJdU05QV95QnZOYWhKcmd6VUtrN1drU2c5ODdwdUNfa0t6TF9HXzVYQWwxcEo2NUV5NER2c2dfS05CQnJaa0M4ajBKVWUtV1prTGhEcUZR?oc=5",
+          "added_at": "2026-11-29 23:00:03"
+        },
+        {
+          "uid": "43ac772bd4a0",
+          "date": "2026-11-29",
+          "title": "GOP, Trump on course to clash over chip export controls",
+          "summary": "トランプ前大統領がNvidia CEOを支援することで、共和党議会とトランプ陣営の間で中国向けチップ輸出規制を巡る対立が生じており、これが中国へのレアアース関連技術の流出管理と密接に関連している。AI競争における米国の優位性維持とレアアース等の戦略物資の輸出管理の間で、政策的な緊張が高まっている。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+          "added_at": "2026-11-29 23:00:03"
+        },
         {
           "uid": "f511bca32f22",
           "date": "2026-10-02",
@@ -5981,56 +6031,6 @@
           "source_type": "industry",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzVQYkZOVFBnbmtoWm9xcHBDQTJJNzdqSzktMTQzRUVwVjNtb0RhWGZEbnpPV0s0dGliYktGazkxaHNweUFHM2dxZ2g5T0F0d05ncE81SS16SEsyN2JlTUJ5WFYwVW5Rd3hwNHd5U3VobVplaWVUbDZNNFZ6alRyTE5KcTJVNjMtN2c?oc=5",
           "added_at": "2026-11-08 11:05:28"
-        },
-        {
-          "uid": "c7bed42d6925",
-          "date": "2026-11-04",
-          "title": "China expands overseas mining stakes, tightening grip on critical minerals - CNBC",
-          "summary": "中国は海外のマイニング事業への出資を拡大し、レアアースなどの重要鉱物の供給チェーンをさらに支配下に置くことで、国際的な影響力を強化している。この戦略により、中国は輸出管理を通じた戦略的な優位性を確保し、世界経済における鉱物資源の支配権を確立しようとしている。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcmdLMDNBV0RKZnhXVU9BYVlKSnRGTl9PcS1fZFhJODhvU0l5YXo3TW45MlJtZzBnWVQyY0F2UkNyZVhoUzUybVV4dDdReEl6UzkwdUdyaWxpTXREcXd1T2YwMkplVFpzTFcybnl2eFpRckItR3laWkFuV0ZIX0RBVmRMU2dTb0ZkRHpZenllenZ0dlc1N3dpZHNNMndjS3BPZ0E?oc=5",
-          "added_at": "2026-11-05 13:45:20"
-        },
-        {
-          "uid": "662e7aa08bc0",
-          "date": "2026-11-04",
-          "title": "The Missing Critical Minerals Investment - Foreign Affairs",
-          "summary": "申し訳ございませんが、記事の具体的な内容が提示されていないため、正確な要約ができません。タイトルのみでは「中国レアアース輸出管理」に関する文脈での適切な要約が困難です。記事本文をご提供いただければ、要約させていただきます。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVhvQkhFZGtJZFd2Uk55TkF6TmdOMGotVTZNQ20xNDktZW1UQUE4Q2FwekloMWxINW4xLWNMRVJ0bHdyRnp4WW1lS19PV1FHYzMtdC14a2VUX2NWeUJiUzQwcFh3dVZEQlBOYzh4UVRUbXpfWXl5RFFDVFF0S1k4NXhFZ29nNjB1?oc=5",
-          "added_at": "2026-11-05 13:45:20"
-        },
-        {
-          "uid": "c8721ecd216d",
-          "date": "2026-11-03",
-          "title": "Utah rare earths project could reduce dependence on China for critical minerals - Fox Business",
-          "summary": "ユタ州のレアアース採掘プロジェクトが進展すれば、中国が支配するレアアース市場への依存を減らし、米国を含む西側諸国がクリティカルミネラルの供給源を多様化できる可能性がある。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXlyeS1vZlI4N3NpR05hV25PMk5JanpTTmxPM1NCR2xmUXZlbVlhdnFPZ25fY2xFM1NEUS1kME1PV0c1VnR4dWF2Ni1RWE1DMGJteFU0SGpQWmEwaGxsalRHRkdNR0dSdGF6R25uV2RKUGF2S2F4VFBIY00zY3ZnNHpTOTNQR2RyaVNzdE5ma2NCVGhmbXFjdlc5TzdxYjR6ZjY5Uk1XSF9KT0tpaWfSAbMBQVVfeXFMTzU4Nkl0UE9TYV9xbnlOMDlOcWZhekZUeDYxVFotY1pOWGxId2JRQWVlcVBhRXZ1Y3lHTHQ0TS1CelgzamhFcklZNGl4Ykl4d051SzhUM0xzMF9LV2hxZWFhS1hsY1F1TXRQT3lmSm16Vk5LWG9EcEdhdHVpLUxGRndmM3ZzNFAzQWhwZUdza3QxNXFDZVY2THA5cVZrM05rNnFoUHJ0MWRCdWRxaklMd0xMTWc?oc=5",
-          "added_at": "2026-11-05 13:45:20"
-        },
-        {
-          "uid": "fdee912c33b8",
-          "date": "2026-11-03",
-          "title": "China’s Message to Its Rivals: You Need What We Make - The New York Times",
-          "summary": "中国はレアアースを含む重要な鉱物資源の供給を戦略的に管理することで、米国や日本などの競争国に対する政治的・経済的影響力を強化している。この戦略を通じて、中国は「自国が製造する資源に依存している国々は中国の意向に従わざるを得ない」というメッセージを送っている。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnJIUk5OdzBMTjhkQkQ4Mlg3TVpJOHlESHQ0Zzh4Ujc3NlFjRkhDajQxbkF1dUJPVERGT2RzQ01BM19hZkxpemd2TGkyMksxMnc2YXFsOG1fN3hyZEs5ajMwaDN6bDVYNE9WUkFZcUlfRC0ySS1XdHd2OGgxa2dVN2x3?oc=5",
-          "added_at": "2026-11-05 13:45:20"
-        },
-        {
-          "uid": "67109b3b7fc0",
-          "date": "2026-11-03",
-          "title": "The Geopolitics of Critical Minerals: Navigating Scarcity, Concentration, and Control - Boston Consulting Group",
-          "summary": "中国がレアアースを含む重要鉱物の採掘・精製・加工で圧倒的な優位性を持つことで、サプライチェーン全体において地政学的な支配力を行使しており、これが資源依存国の戦略的脆弱性となっている。米国や日本などの先進国は、中国への依存低減と供給源の多角化、代替材料の開発を通じて対抗する必要がある。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JZlFFODh4Z05fV2RRX2F6a25ZZUVENmRQTnFsTGpMNUl3bEVhZFVWeS1pd2ZWQ3N0aVh1b0Zzb3ZEbmI2WVpDOXJleE04Yl9aVmJZTmtqNzNKRTZ1LWtiOTh2a0VLN1JfZjNHZU1nMW85aE1zbkE?oc=5",
-          "added_at": "2026-11-05 13:45:20"
         }
       ]
     },
@@ -6041,8 +6041,48 @@
       "description": "下院中国特別委員会・運輸長官等の政権高官・議会が、自動車メーカー個社の中国企業との提携・技術供与を名指しで批判する動きを追跡（2026年9月フォード事案を契機に新設）",
       "color": "#8e2de2",
       "icon": "🚨",
-      "last_checked": "2026-11-29 06:40:01",
+      "last_checked": "2026-11-29 23:00:37",
       "items": [
+        {
+          "uid": "811ed3553faf",
+          "date": "2026-10-01",
+          "title": "Khanna asks AI firms for information on efforts by China to access code - The Hill",
+          "summary": "米国下院議員ハナが、中国がコードにアクセスするための努力に関する情報をAI企業に要求したことから、中国による技術流出の懸念が高まっており、米国企業の対中提携が政治的に批判される背景となっている。",
+          "source": "下院中国特別委員会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclk2UmVWTVpPQ3Ixd0V0elJQZkFKWVZFTlhjeGRoajlxcVBUSVB6UkRtcTBPaUNIaTVGMHVQbW9DUFZUUUJTOW12V2JtdTFfWU5ESFdxTTV6RUU5SVFrRUdVOExRXzJWaUxUczUyTHE5TVpOY2gxN0ZBY19jNS1JLTRsbm1OVTFuNTYxbWJR0gGTAUFVX3lxTE9vVmsyQUFITzlYd0lsTTBfNUdWdEhwOHQwNk51YkY0aVlRQllVYXlQbFB5cGxrYmpyOTNBX2hsZ3haTTY3d3RXQnY4NVhfY3dCcl9XRHVHamVGdld5VWxRZ3JZMzdCM214aDE2QXJQX1QzYllfbnMtVHFhbUFaSVI3aHd6MUxQcVFGaXB0SnFIaERCVQ?oc=5",
+          "added_at": "2026-11-29 23:00:25"
+        },
+        {
+          "uid": "d89ff283f02b",
+          "date": "2026-11-17",
+          "title": "U.S. lawmakers want Mercedes to disclose details of Chinese ties - Automotive News",
+          "summary": "米国の議員がメルセデスに対して中国との提携詳細の開示を要求しており、自動車メーカーの対中関係が政治的に問題視されていることが明らかになった。",
+          "source": "下院中国特別委員会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGg4RTBTa3RtZXVDa3pPUVdWNkRtU1JyZGRQd2xoUlZhbUhCN3RzeTJnaDEzeE1EZjEydFlxYXNfN1lEN3ViaWhMdUpkYUlVeWxlekk1U3RZRjdSX1NMc2xMWFhoWE4zSFk2TWc3dkNEeUxma1lFX1FWaTlXX042MHlXMnAxdw?oc=5",
+          "added_at": "2026-11-29 23:00:25"
+        },
+        {
+          "uid": "43ac772bd4a0",
+          "date": "2026-11-29",
+          "title": "GOP, Trump on course to clash over chip export controls",
+          "summary": "トランプ前大統領とNvidia CEO黄仁勲の同盟関係により、共和党内で中国へのチップ輸出規制を巡る対立が深刻化し、AI産業での覇権争いに影響を与える可能性がある。トランプの貿易権限拡大とNvidiaの対中ビジネス利益が、議会の安全保障政策と相容れない状況が生じている。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+          "added_at": "2026-11-29 23:00:25"
+        },
+        {
+          "uid": "fd571332196c",
+          "date": "2026-11-28",
+          "title": "Sunday Shows preview: Huang’s return rocks Capitol Hill; Congress has unfinished business before gaveling out",
+          "summary": "この記事は自動車メーカーの対中提携に関するものではなく、NvidiaのCEO Jensenウアンが中国スパイ疑惑に関連した不倫スキャンダルの後に復帰したことについて、米国議会が国家安全保障上の懸念からの両党による精査とトランプ大統領の関与の可能性を審議する内容です。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+          "added_at": "2026-11-29 23:00:25"
+        },
         {
           "uid": "1cc95ed460c0",
           "date": "2026-11-17",
@@ -8001,46 +8041,6 @@
           "source": "トランプ政権高官",
           "source_type": "politician",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWFmdXgtSW1INW5WX29iNTUtN0dZZ0dsajMzaVJTRFRzTzE1TnlYQkNmWUsxREJ3aU92N2lzOXlfaXVWNWRqY01CZTgwck4yOE1aejBiTmhjdjRaZ19uZXBlWFh5YXpXZHNGX2lnOWxCbjRzaVRXLTkxTWNMalBBQ1B6emh2RWVmajZKR2RR?oc=5",
-          "added_at": "2026-11-09 11:26:21"
-        },
-        {
-          "uid": "adc4ea0f37a7",
-          "date": "2026-11-08",
-          "title": "Nvidia investigates reports of CEO’s relationship with alleged Chinese spy",
-          "summary": "この記事は「自動車メーカーの対中提携への政治的批判」とは直接的な関連性がありません。記事の内容はNvidiaのCEOが中国スパイとの関係を調査されるという経営トップの個人的スキャンダルであり、自動車産業における対中ビジネス提携や政治的批判の問題ではないため、要約対象の文脈に適していません。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/policy/technology/6206971-nvidia-investigates-jensen-huang/",
-          "added_at": "2026-11-09 11:26:21"
-        },
-        {
-          "uid": "b9219ca4d60b",
-          "date": "2026-11-08",
-          "title": "El-Sayed open to working with Trump on affordable healthcare",
-          "summary": "この記事は「自動車メーカーの対中提携への政治的批判」には関連していません。記事はミシガン州の新任民主党上院議員アブドゥル・エル・セイドがトランプ大統領とヘルスケア政策での協力に開放的であることについて述べており、自動車産業や中国関連の内容は含まれていません。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/homenews/senate/6206856-el-sayed-trump-healthcare-deal/",
-          "added_at": "2026-11-09 11:26:21"
-        },
-        {
-          "uid": "7f092851de78",
-          "date": "2026-11-08",
-          "title": "AI nearly had US troops attack a Chinese ship. Nobody could check its work.",
-          "summary": "AI システムの独立した監視と検証可能な記録の欠如が国家安全保障に深刻なリスクをもたらすことから、自動車メーカーが中国との提携を進める際にも、AI 活用による意思決定プロセスの透明性と政治的な監視が必要であるという主張を示唆している。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/opinion/technology/6205531-preventing-future-ai-incidents/",
-          "added_at": "2026-11-09 11:26:21"
-        },
-        {
-          "uid": "d8fba0acc8f6",
-          "date": "2026-11-08",
-          "title": "Hakeem Jeffries says he’s a ‘hard yes’ to impeach Hegseth",
-          "summary": "申し訳ございませんが、提供いただいた記事は「自動車メーカーの対中提携への政治的批判」とは無関係で、米国の国防長官に対する弾劾についての内容です。要約のご依頼にお応えできません。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/homenews/house/6206617-jeffries-supports-hegseth-impeachment/",
           "added_at": "2026-11-09 11:26:21"
         }
       ]
