@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>US Midterms | World News</title>
   <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js">/* KEY DEVELOPMENTS
-   - Democrats achieved a 'blue tsunami' victory on November 3, 2026, winning control of both chambers of Congress with strong House majority and Senate gains, marking the strongest Democratic showing in decades.
-   - President Trump's approval rating hit historic lows, with articles citing grim mood among GOP strategists and suggesting Trump's unpopularity directly contributed to the Republican collapse across multiple districts and states.
-   - Scott Colom won Mississippi's Senate race, becoming the state's first Black US Senator since Reconstruction in a 'seismic shift' for the Deep South.
-   - Democrats flipped traditionally safe Republican seats including Ohio's 10th District where longtime GOP Rep. Mike Turner was ousted by Democrat Kristina Knickerbocker after winning by 18 points in 2024.
-   - Democrats achieved unexpected victories in Texas and other Southern states, with youth turnout and Latino voter turnout surge playing critical roles in the wave, though Republicans pledged to reclaim Texas by 2028.
+   - Democrats achieved a 'blue tsunami' in the 2026 midterms, winning approximately 14 percentage points in the national House popular vote—a swing of over 15 points and the second-largest for any out-of-power party since WWII.
+   - Democrats flipped nine GOP-held Senate seats to secure a 56-44 majority, including significant wins in Ohio (Kristina Knickerbocker over Mike Turner), Mississippi (Scott Colom defeating Cindy Hyde-Smith for the state's first Black senator since Reconstruction), and Alaska (Mary Peltola over Dan Sullivan).
+   - Trump's approval rating hit historic lows, and Republicans experienced internal recriminations, with Trump's midterm strategist James Blair acknowledging deeper structural problems beyond tactical issues.
+   - Democrats made historic gains in traditionally red states, including sweeping all statewide offices in Texas and flipping Wisconsin back to a 'blue state' according to former GOP Governor Tommy Thompson.
+   - Lauren Boebert was ousted from Congress after years of scandals, exemplifying broader Republican losses linked to individual candidate vulnerabilities and Trump's unpopularity.
 */
 </script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
@@ -135,9 +135,9 @@
 
 <header class="site-header">
   <div class="logo" onclick="location.href='index.html'">World<em>News</em></div>
-  <div class="header-date">Monday</div>
+  <div class="header-date">Thursday</div>
   <div class="header-spacer"></div>
-  <div class="update-time">Updated: 2026-11-16 JST</div>
+  <div class="update-time">Updated: 2026-12-03 JST</div>
   <div class="lang-toggle">
     <a href="../jp/midterm.html">JP</a>
     <a href="midterm.html" class="active">EN</a>
@@ -241,7 +241,7 @@
 </div>
 
 <footer class="site-footer">
-  Data: Cook Political Report / 270toWin &nbsp;|&nbsp; Updated: 2026-11-16
+  Data: Cook Political Report / 270toWin &nbsp;|&nbsp; Updated: 2026-12-03
 </footer>
 
 <script>
@@ -342,11 +342,11 @@ const stateData = {
 // Key races for 2026 sidebar
 const keyRaces = {
   senate: [
-    { state: "MS", incumbent: "Cindy Hyde-Smith (R)", party: "D", rating: "safe-d", label: "MS-SEN: Colom (D) def. Hyde-Smith (R)" },
-    { state: "OH", incumbent: "J.D. Vance (R)", party: "D", rating: "lean-d", label: "OH: Democratic gains in state elections" },
-    { state: "TX", incumbent: "Ted Cruz (R)", party: "R", rating: "likely-r", label: "TX: Looming 2028 battleground" },
-    { state: "SC", incumbent: "Tim Scott (R)", party: "R", rating: "likely-r", label: "SC: Trump-backed candidate underperformed" },
-    { state: "NC", incumbent: "Thom Tillis (R)", party: "R", rating: "lean-r", label: "NC: Trump-backed candidate underperformed" },
+    { state: "OH", incumbent: "Mike Turner (R)", party: "D", rating: "likely-d", label: "Ohio 2026" },
+    { state: "MS", incumbent: "Cindy Hyde-Smith (R)", party: "D", rating: "likely-d", label: "Mississippi 2026" },
+    { state: "AK", incumbent: "Dan Sullivan (R)", party: "D", rating: "likely-d", label: "Alaska 2026" },
+    { state: "TX", incumbent: "Ted Cruz (R)", party: "R", rating: "lean-r", label: "Texas 2026" },
+    { state: "GA", incumbent: "Jon Ossoff (D)", party: "D", rating: "likely-d", label: "Georgia 2026" },
   ],
   house: [
     { state:'NY-3', incumbent:'(Open)', party:'D', rating:'toss', label:'Toss-up' },
@@ -378,8 +378,8 @@ const seatCounts = {
 
 // 2026 predictions (rough)
 const predictions = {
-  senate:   { r:49, d:51, toss:0, total:100 },
-  house:    { r:210, d:225, toss:0, total:435 },
+  senate:   { r:44, d:56, toss:0, total:100 },
+  house:    { r:180, d:255, toss:0, total:435 },
   governor: { r:22, d:14, toss:0, total:50 },
 };
 
@@ -4284,7 +4284,7 @@ function drawRaces() {
 }
 
 /* =====================================================
-   UPCOMING SCHEDULE (next 8 weeks from 2026-11-16 → 2027-01-11)
+   UPCOMING SCHEDULE (next 8 weeks from 2026-12-03 → 2027-01-28)
    ===================================================== */
 const upcomingSchedules = {
   senate: [

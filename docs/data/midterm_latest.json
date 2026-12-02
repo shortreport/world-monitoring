@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-16T11:26:15.768288+09:00",
-  "article_count": 53,
+  "generated_at": "2026-12-03T02:54:53.787857+09:00",
+  "article_count": 51,
   "projections": {
     "senate": {
-      "r": 49,
-      "d": 51,
+      "r": 44,
+      "d": 56,
       "tossup": 0
     },
     "house": {
-      "r": 210,
-      "d": 225,
+      "r": 180,
+      "d": 255,
       "tossup": 0
     },
     "governor": {
@@ -19,97 +19,81 @@
     }
   },
   "key_developments": [
-    "Democrats achieved a 'blue tsunami' victory on November 3, 2026, winning control of both chambers of Congress with strong House majority and Senate gains, marking the strongest Democratic showing in decades.",
-    "President Trump's approval rating hit historic lows, with articles citing grim mood among GOP strategists and suggesting Trump's unpopularity directly contributed to the Republican collapse across multiple districts and states.",
-    "Scott Colom won Mississippi's Senate race, becoming the state's first Black US Senator since Reconstruction in a 'seismic shift' for the Deep South.",
-    "Democrats flipped traditionally safe Republican seats including Ohio's 10th District where longtime GOP Rep. Mike Turner was ousted by Democrat Kristina Knickerbocker after winning by 18 points in 2024.",
-    "Democrats achieved unexpected victories in Texas and other Southern states, with youth turnout and Latino voter turnout surge playing critical roles in the wave, though Republicans pledged to reclaim Texas by 2028."
+    "Democrats achieved a 'blue tsunami' in the 2026 midterms, winning approximately 14 percentage points in the national House popular vote—a swing of over 15 points and the second-largest for any out-of-power party since WWII.",
+    "Democrats flipped nine GOP-held Senate seats to secure a 56-44 majority, including significant wins in Ohio (Kristina Knickerbocker over Mike Turner), Mississippi (Scott Colom defeating Cindy Hyde-Smith for the state's first Black senator since Reconstruction), and Alaska (Mary Peltola over Dan Sullivan).",
+    "Trump's approval rating hit historic lows, and Republicans experienced internal recriminations, with Trump's midterm strategist James Blair acknowledging deeper structural problems beyond tactical issues.",
+    "Democrats made historic gains in traditionally red states, including sweeping all statewide offices in Texas and flipping Wisconsin back to a 'blue state' according to former GOP Governor Tommy Thompson.",
+    "Lauren Boebert was ousted from Congress after years of scandals, exemplifying broader Republican losses linked to individual candidate vulnerabilities and Trump's unpopularity."
   ],
   "key_races": {
     "senate": [
       {
+        "state": "OH",
+        "incumbent": "Mike Turner (R)",
+        "party": "D",
+        "rating": "likely-d",
+        "label": "Ohio 2026",
+        "note": "Kristina Knickerbocker defeated GOP Rep. Mike Turner after he won by 18+ points in 2024, marking a dramatic swing."
+      },
+      {
         "state": "MS",
         "incumbent": "Cindy Hyde-Smith (R)",
         "party": "D",
-        "rating": "safe-d",
-        "label": "MS-SEN: Colom (D) def. Hyde-Smith (R)",
-        "note": "Scott Colom defeated incumbent Republican Senator Cindy Hyde-Smith after prolonged counting, making him Mississippi's first Black senator since 1874."
+        "rating": "likely-d",
+        "label": "Mississippi 2026",
+        "note": "Scott Colom won narrowly over incumbent Hyde-Smith, giving Mississippi its first Black US senator since 1874."
       },
       {
-        "state": "OH",
-        "incumbent": "J.D. Vance (R)",
+        "state": "AK",
+        "incumbent": "Dan Sullivan (R)",
         "party": "D",
-        "rating": "lean-d",
-        "label": "OH: Democratic gains in state elections",
-        "note": "Multiple Democratic victories in Ohio, including defeat of longtime GOP Rep. Mike Turner in the 10th District by Democrat Kristina Knickerbocker."
+        "rating": "likely-d",
+        "label": "Alaska 2026",
+        "note": "Mary Peltola defeated two-term incumbent Sullivan despite Trump carrying Alaska in 2024, flipping the ninth GOP seat."
       },
       {
         "state": "TX",
         "incumbent": "Ted Cruz (R)",
         "party": "R",
-        "rating": "likely-r",
-        "label": "TX: Looming 2028 battleground",
-        "note": "Democrats swept Texas statewide offices in 2026, prompting Sen. Ted Cruz to pledge Texas will 'be red again' and establishing Texas as the 'big kahuna' in 2028 presidential race."
-      },
-      {
-        "state": "SC",
-        "incumbent": "Tim Scott (R)",
-        "party": "R",
-        "rating": "likely-r",
-        "label": "SC: Trump-backed candidate underperformed",
-        "note": "Trump's chosen GOP Senate candidate underperformed in South Carolina, a state Republicans have dominated since 1998."
-      },
-      {
-        "state": "NC",
-        "incumbent": "Thom Tillis (R)",
-        "party": "R",
         "rating": "lean-r",
-        "label": "NC: Trump-backed candidate underperformed",
-        "note": "Trump's chosen GOP Senate candidates fared poorly in North Carolina during the midterm elections."
+        "label": "Texas 2026",
+        "note": "Democrats swept all statewide offices in Texas; Cruz pledged 'Texas will be red again' amid suggestions it could be a 2028 battleground."
+      },
+      {
+        "state": "GA",
+        "incumbent": "Jon Ossoff (D)",
+        "party": "D",
+        "rating": "likely-d",
+        "label": "Georgia 2026",
+        "note": "Sen. Ossoff won a commanding reelection victory with a broad coalition, drawing 2028 presidential speculation."
       }
     ],
     "house": [
       {
-        "state": "OH-10",
-        "incumbent": "Mike Turner (R)",
-        "party": "D",
-        "rating": "safe-d",
-        "label": "OH-10: Knickerbocker (D) def. Turner (R)",
-        "note": "Democrat Kristina Knickerbocker defeated Rep. Mike Turner, who had represented the district since 2003 and won reelection in 2024 by over 18 points."
-      },
-      {
         "state": "CO-03",
         "incumbent": "Lauren Boebert (R)",
         "party": "D",
-        "rating": "safe-d",
-        "label": "CO-03: Boebert ousted after scandals",
-        "note": "Rep. Lauren Boebert was spectacularly ousted from Congress after years of scandals tanked her re-election bid."
-      },
-      {
-        "state": "AZ-05",
-        "incumbent": "Andy Biggs (R)",
-        "party": "D",
-        "rating": "lean-d",
-        "label": "AZ: Democratic gains in state races",
-        "note": "Democratic gubernatorial candidate Gov. Katie Hobbs won a second term, running against Rep. Andy Biggs and positioning Arizona as Democratic-leaning."
+        "rating": "likely-d",
+        "label": "Colorado District 3",
+        "note": "Lauren Boebert was ousted from Congress after years of scandals tanked her re-election bid."
       }
     ],
     "governor": [
-      {
-        "state": "AZ",
-        "incumbent": "Katie Hobbs (D)",
-        "party": "D",
-        "rating": "safe-d",
-        "label": "AZ-GOV: Hobbs (D) re-elected",
-        "note": "Gov. Katie Hobbs won a second term, offering a stark contrast to her Republican opponent on democratic values."
-      },
       {
         "state": "TX",
         "incumbent": "Greg Abbott (R)",
         "party": "R",
         "rating": "likely-r",
-        "label": "TX-GOV: Abbott holds office",
-        "note": "Democrats swept Texas statewide offices including a gain in the gubernatorial race, establishing the state as a 2028 battleground."
+        "label": "Texas Governor 2026",
+        "note": "Democrats swept all statewide offices in Texas, potentially threatening Republican control in the governor's race."
+      },
+      {
+        "state": "AZ",
+        "incumbent": "Katie Hobbs (D)",
+        "party": "D",
+        "rating": "likely-d",
+        "label": "Arizona Governor 2026",
+        "note": "Gov. Katie Hobbs won a second term against Republican Andy Biggs, citing contrast in values and Trump's unpopularity."
       }
     ]
   },
