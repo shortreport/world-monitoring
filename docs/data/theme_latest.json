@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 13:43:35",
+  "generated_at": "2026-12-04 14:47:46",
   "themes": [
     {
       "id": "iaa",
@@ -8,8 +8,78 @@
       "description": "欧州委員会・欧州議会の審議動向、EU要人発言、欧州メディア論調を追跡",
       "color": "#003F8A",
       "icon": "🇪🇺",
-      "last_checked": "2026-12-03 13:42:21",
+      "last_checked": "2026-12-04 14:46:49",
       "items": [
+        {
+          "uid": "5801af2b094b",
+          "date": "2026-12-03",
+          "title": "BMZ, Forsee Power and Impact call for mandatory battery pack assembly in Europe under Industrial Accelerator Act - Sustainable Bus",
+          "summary": "BMZ、Forsee Power、Impactは欧州産業加速法案（IAA）下でのバッテリーパック組立の欧州内での義務化を求めており、これにより欧州のバッテリー産業の競争力強化とサプライチェーン自給率向上を目指しています。",
+          "source": "Google News",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONm1sU21idjRnbnhsYzFvV0NwOVRacVFXd091OXI1dHFtbDgtUzF4OEl1bUU0V2MzUWtYMl9GZzJQemRyRng5OHZjcTVpUFhUSEgtaWpLTlFkbEJpUDhicWlOaWo0d2p0NGktVVZ2ZjFBdThxcXNMVDRHakV6a3BNN1lFZm9RU3FSOVV3Yk1IanlUT19BVnpQR1lBVUQ4RUVlWmtYSmpQU3lnbTZaOEE?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
+        {
+          "uid": "d0d5d16ab003",
+          "date": "2026-12-03",
+          "title": "Stellantis CEO Antonio Filosa picked to head Europe’s ACEA lobby group - Automotive News",
+          "summary": "ステランティスのCEOアントニオ・フィローザがヨーロッパの自動車産業ロビー団体AECAの会長に選出され、欧州産業加速法案（IAA）などの規制環境における業界の利益代表として重要な役割を担うことになった。",
+          "source": "Google News",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTFlvU2dnVzlub1lMQzJjSVJQVmNZRFhMbERtUVc2M2FKemNtTDFkWm42Ni1CRmJvSXBPdXJVQWZLMlNhNjY4LUZpZnBiQkdlRDJLZGhTc3MtaEhaUDIxM25hUGNFbXZQS3RHRFdtczhsV2pnQWVDTElHMVlRMW9iaGppNHRGTFlpYktfQQ?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
+        {
+          "uid": "d5af1a6ba845",
+          "date": "2026-12-03",
+          "title": "Korean businesses urge legal and diplomatic push against EU industry bill - Chosunbiz",
+          "summary": "韓国企業がEUの産業加速法案に対して法的・外交的な対抗措置を求めており、同法案が韓国産業に不利な影響を与えると懸念している状況を示しており、韓国政府への働きかけが強まっている。",
+          "source": "Google News",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVpEcERhN3E3cERPTzNTc1U3YU5lNW5UNUIyTWVRQTJRQVdfZU5veXNoWlV3SHN1YnY5elo3ZDVsZTZkNTRRSTBJV3VTSXowd1RXeUxwNHgtcURva0ZhQjY5Vmh1SVNjT1kzQnpIc0IyNHh3clBoVVIwSGd6NlcwaHh30gGWAUFVX3lxTFBid2pqUlFTeWJXSWp3RmZMei1NbDZZdm12NGVaaUZGakZDZ19FcUVwUjFiVjVlaGFPSDc1UXk5LTdhMmRuOWpoREJJbG5nRE94SjBwa2ZOOE9WM2UzMllLX3lBM1hxQ3VOdVhTQjhvelN5TU42N2E2WEt2c2ViNmpxd1N5SGEzZkdaVFR2aHl5bzhVV2hhZw?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
+        {
+          "uid": "b2caecc803b3",
+          "date": "2026-11-29",
+          "title": "Industrial Accelerator Act, public procurement and Critical Raw Materials Act to dominate 3 December ‘Competitiveness’ Council agenda - Agence Europe",
+          "summary": "欧州産業加速法案（IAA）は12月3日の「競争力」評議会の議題の中心となり、公共調達と重要原材料法と共に、欧州の産業競争力強化のための重要な施策として議論される予定である。",
+          "source": "Google News",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSFhUN204S2dieGNobEJqSlpFc0RKclY2YlA3T2VqZThHM0FiV0dLS3doRWtoVnZ6R0s3T092bmNkYWtFdHNFWXpOdmtUdTJUaVBFZUY5UEp2LWg3bVZFeXZBWGtXWWFQZjVuUXU2elB1alhldWZpX3Y4WTd3TWZjWUQyUFJvb0RqZmVXWVQ0VWZMUnlPdU9HRzVZU01zaHhFLTJvd0xRLUdXTm5sa3R0Z1p2b05oTWxpQzhjMzRZUVhRMERDSXFGSFdOel9JN3kzVDN3aHEzeEpIeUR4b3ZoRUR4ZTJkdDg5aWJRS3h6MFJSaDVXai1KNGRUVUd1a2RkTmk3MlNPeFozVmxCY3c?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
+        {
+          "uid": "fe20be066732",
+          "date": "2026-12-03",
+          "title": "EU Raises Intra-Bloc Protection Barriers ... FKI: “We Must Respond Before It Closes Its Doors” - 매일경제",
+          "summary": "EUが産業競争力強化のため域内保護主義を強化する欧州産業加速法案を推進している中、韓国経済団体は日本を含む外国企業との競争が激しくなる前に対応戦略を構築すべきだと警告している。",
+          "source": "Google News",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NUEUtTm9HVGFMWHpFcDVyWWJsQkNEb0lCOWxfMWVaRzBqa01qVW0xbFUzX0JWYXI0Sm9JTjEyS010WFAya1p3M3ZxQ1g5czZfcExn?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
+        {
+          "uid": "f04d76f1f027",
+          "date": "2026-12-03",
+          "title": "Made in or with Europe? EU members are split over trusted partners - Reuters",
+          "summary": "EU加盟国は、欧州産業加速法案（IAA）の下での「信頼できるパートナー」の定義について分裂しており、一部の国は米国やその同盟国との協力を望む一方で、他国は欧州内での生産と自給を優先したいと考えている。この相違は、戦略的産業部門での投資と供給チェーン管理に関する政策決定に影響を与えている。",
+          "source": "欧州公式機関",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRFpHbmd4ZzNYRzNMdi0za25nX3R0RFdMa1htcGdHdzZjTUp0SG56YjNscjBmakJDSVNnVXFmRVhwekh6WWxIN0dsXzFJcU9ENzdCa0FKM0RkWjYtdkZYRmRzR2puSW4welhRcFBVWU0wM2Y5eFI0WHpyYXBjSFgyemtwTDd4SkRPbHlZNVV2dnlYMW5WNHpCUVJqU2UxeFFFaXh3ekRxV2x5S3RMWnU5RU00NUdFWGhReGxLZ1JaQ1BkejdacElJ?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
+        {
+          "uid": "a8dcf3f68e32",
+          "date": "2026-12-03",
+          "title": "Korean businesses urge legal and diplomatic push against EU industry bill - Chosunbiz",
+          "summary": "韓国企業は、欧州産業加速法案（IAA）が韓国企業に不公正な負担を強いるとして、法的対抗措置と外交交渉による撤廃を韓国政府に要求している。同法案は欧州企業への過度な優遇措置により、第三国企業の競争環境を著しく害する懸念がある。",
+          "source": "欧州公式機関",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYndqalJRU3liV0lqd0ZmTHotTWw2WXZtdjRlWmlGRmpGQ2dfRXFFcFIxYlY1ZWhhT0g3NVF5OS03YTJkbjlqaERCSWxuZ0RPeEowcGtmTjhPVjNlMzJZS195QTNYcUN1TnVYU0I4b3pTeU1ONjdhNlhLdnNlYjZqcXdTeUhhM2ZHWlRUdmh5eW84VVdoYWfSAZYBQVVfeXFMUGJ3ampSUVN5YldJandGZkx6LU1sNll2bXY0ZVppRkZqRkNnX0VxRXBSMWJWNWVoYU9INzVReTktN2EyZG45amhEQklsbmdET3hKMHBrZk44T1YzZTMyWUtfeUEzWHFDdU51WFNCOG96U3lNTjY3YTZYS3ZzZWI2anF3U3lIYTNmR1pUVHZoeXlvOFVXaGFn?oc=5",
+          "added_at": "2026-12-04 14:46:39"
+        },
         {
           "uid": "f97cc4c97283",
           "date": "2026-12-02",
@@ -1939,76 +2009,6 @@
           "source_type": "official",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR2hfUUxIQVY4SHZnMXdJNkozczhxa2t3eHVGdHZTc0x0aEd1RFlaeFRfWUZuWXhvYXpWTVdfYmRkVWRrMnZlQWg1TEJQMEstbmlvU1dFekt3WHBjWmJpOVpEbF9VTW1tdEdKWlh0MXc4dTNuR1J0MTNCMWY2WG0yTnhkM2lOaGt1UExTV3cxTVFxM0l4OTdUal95aw?oc=5",
           "added_at": "2026-10-19 15:40:58"
-        },
-        {
-          "uid": "e4e74f4cdd1b",
-          "date": "2026-10-15",
-          "title": "Late discord delays Franco-German deal on Made in Europe, car emissions - POLITICO.eu",
-          "summary": "フランスとドイツの対立により、欧州産業加速法案に関する自動車排出ガス規制と「ヨーロッパ製造」要件についての合意が遅延している。両国は産業競争力強化と環境規制のバランスをめぐって最後の協議段階で意見が対立している。",
-          "source": "欧州公式機関",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0hYUjNQQVNuY1pyc2JJSmtFZGU3MWpoUlk1TnRheUNJdmU3a2h6OEpSemRCeDZYaVg1bFZJUGNCVFZLc0hURWtyNHVhSTZDcWJ2alhuME81NExubk1NeWJQTjF0eWdLVzNGaTlfZmJRZGVsU0ZPV0E4UUU1ejJyS1djcTB3aENXVzdsY1YyN3o?oc=5",
-          "added_at": "2026-10-19 15:40:58"
-        },
-        {
-          "uid": "74c287b4fe64",
-          "date": "2026-10-16",
-          "title": "Germany, France push to scrap climate neutrality goal for cars - The Detroit News",
-          "summary": "ドイツとフランスが、欧州産業加速法案（IAA）の枠組みで、自動車産業の2035年までのカーボンニュートラル達成義務を廃止するよう圧力をかけている。これは、EU域内の自動車メーカーの競争力強化と産業振興を優先させようとする動きである。",
-          "source": "欧州公式機関",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZEt6RXVkTURRdEQwaWZiZnlfaHZiUVdYc1Z4RUlTMFg4akxZRGwwdXR3WDhVWThFQktSXzRTZzZtVmtiRlZPUmEzaEJTY3dyZENidEJTNVB2Mk04VklRc3lOT2djWjlwSmRzUTJsZWpSYTl4RXRfTGItM2tYOExaNS1WU3AxYWcwQXVwVlR2SkFVSTdvUmV3eVA5aXUzNGJlb2EzQ1VmNU80cjVXazFBbzJNekh4TGg0SjByVHpvaF95aFZNaERYSno5NkpnX1Z6Wi13djRBRE9FZ1NabjRtR1hn?oc=5",
-          "added_at": "2026-10-19 15:40:58"
-        },
-        {
-          "uid": "b63085e066ad",
-          "date": "2026-10-16",
-          "title": "France and Germany strike car-industry deal linking 2035 engine rules to ‘Made in Europe’ push - Euronews.com",
-          "summary": "フランスとドイツは、2035年のエンジン規制とEU内での自動車産業競争力強化を連動させる協議を合意し、欧州産業加速法案の枠組みの中で欧州製自動車産業の保護と規制緩和のバランスを図ろうとしている。",
-          "source": "欧州公式機関",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ3NZUzRSX21Na3RENWhRT09JM1V0YWRvWnloQ25TZE9YRU43b1gzZGZxOTBpbEV2Y2l6SkExR0V6cEg4UlkwdWc3RURqSXhnT1VSSGhvWDEyVmNObkpadWt6eVdxY2VrTV9UbFB5XzdxS2JhbWVtT2VlU3JaNVVQSmRJdV9sd2FoZXBRcE96bnVrd2xkNU1xaWlIV0NKUEdHZFBscHdfd0wwVTVjaWd5bG9VdDY1aGNxb3JxTGNJUjdYMG1O?oc=5",
-          "added_at": "2026-10-19 15:40:58"
-        },
-        {
-          "uid": "acb9f25b62b1",
-          "date": "2026-10-16",
-          "title": "France, Germany strike bargain on Made in Europe, car emissions - POLITICO.eu",
-          "summary": "フランスとドイツは欧州産業加速法案に関連して、欧州製品の優遇と自動車排出基準に関する合意に達した。この合意は、欧州の競争力強化と産業政策の統一を目指す動きの一環である。",
-          "source": "欧州公式機関",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONk5oaXZyckpxU09odzdjNzRjU3Y5cjdFcDJJNzlYVDlMdEJNSHpEbG1nQ1p2YXpLOUdyWVk1X0ZkNkxuaWFickQwQjJOYmEtX3lEZFpvd21mdlBNdGl3RlZzVU1PbmNjaXJJUWRwYVZpX0F3djc3ZGpOVmVGM0o2SklRY3lSdnVzREM1Q3F6Qkc5dnRLeGZ5OE1pNmZVV05xU3c?oc=5",
-          "added_at": "2026-10-19 15:40:58"
-        },
-        {
-          "uid": "cec99b1ccadf",
-          "date": "2026-10-14",
-          "title": "Industrial Accelerator Act – with over 5,000 amendments, European Parliament groups sharpen arguments ahead of examination of text - Agence Europe",
-          "summary": "欧州産業加速法案（IAA）に関して、欧州議会の各会派が5,000件以上の修正案を提出し、テキスト検討に向けて主張を鮮明にしている。この多数の修正案は、EU産業競争力強化に向けた法案の詳細内容について、議会内での議論が活発化していることを示している。",
-          "source": "欧州公式機関",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRzNpT3VUNnQ0TTg0Yl9RWWZ1ZDZsNjRHemdaWFFjMXItY2MxNFd6T09jUy1YMEFjajlob1FWTThKd2pjVzVWb3RhTEc3a1BNLVpoUWRhbFR1OHJ6NU1BNHFsamhaMXNTWFpXT0lFMkdnNzVmc0tkNFdpRFpieWNfQm5IQjJ4YWJ5LTZDQlhVQmc2WDJqQzE5ejlNV016RFZhQkZtSXJrbm42djB6cTZ6MDdtZWo0VFJkdUM0RjdIbmdBR3B5dEEybUNZU1BuMmRBN0NlclFJS2lfMmltTGRTNXppcmxEQk5DY0NuSkk2dVlqTENIUS0tcF9vZVMzazdNMUNjd21UM1M?oc=5",
-          "added_at": "2026-10-16 18:33:44"
-        },
-        {
-          "uid": "628d922d5b2d",
-          "date": "2026-10-15",
-          "title": "France drops opposition to UK being included in ‘Made in Europe’ legislation - The Guardian",
-          "summary": "フランスが英国の「メイド・イン・ヨーロッパ」規制への参加反対を撤回し、欧州産業加速法案（IAA）における英国の包含が可能になったことを示している。このフランスの方針転換により、欧州の産業競争力強化を目指す規制枠組みに英国も参加できるようになる可能性が高まった。",
-          "source": "Google News",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObjBBTXVvSW93MjJBSnFIMm1yMW5nMmpxbzBHU1NrWFZDMVRhdTlkVzlDcEpVTC1DZmdNdHdnbmtWdWh4ZTVNREJBNWRCOEVOWUxDbEptdHcwNDlhYzA2UEhjOU1Xc2Nla0lnTlJQM0NTQktCZ3IzelNkWi1XYnVwWXc2VDlUTFF5bWltVm5sdTF5enF4U1htVkZGTy0yYnA4WmJKbjIxa0NCdTRqNXFDZTZ3WndjcmhZdWpVLQ?oc=5",
-          "added_at": "2026-10-16 14:30:30"
-        },
-        {
-          "uid": "343a07ef341b",
-          "date": "2026-10-15",
-          "title": "Japan calls for trusted partner status to support Europe’s reindustrialisation and strengthen their economic partnership - The Parliament Magazine",
-          "summary": "日本は欧州産業加速法案（IAA）の文脈で、欧州の再工業化を支援し経済パートナーシップを強化するため、信頼できるパートナー（trusted partner）としての地位を求めている。これにより、日本企業が欧州の産業政策の恩恵を受けられる立場の確保を目指している。",
-          "source": "Google News",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMFRYX0ltekctSHNZaXVib1ZnY01QSjBrM1NkMUx6UXY0V29qRklMa3VMN255YUQ1WlhxMjBEWVFFMGlFWkgxdk16NkxRVzVfS1hOWmFuYWJndmkyRFl0UFVIcHI1ZzBrV3RHQVhyOVpXazBJQ0VBa2Y2QzJQYWliNkZKbmEzTVJUSU9nYXBUcUhyTzRzTlFjTl9xSnlsSlpxQWpnblgyMWdCXzFvSjJWM2VDMmhhSXVrMjByQmt2X25QczlELTB4NTBPOU1QQXlCLW9EVjc3bXpTaUdVS3JBVUNNS1NrUk1uandfWTgtZF9iUHZ2Q3l5WVZabGlmUmN6RFE?oc=5",
-          "added_at": "2026-10-15 18:24:21"
         }
       ]
     },
@@ -2019,8 +2019,68 @@
       "description": "米議会審議・トランプ政権動向・業界団体意見・中国政府反応・メディア論調を追跡",
       "color": "#B22234",
       "icon": "🚗",
-      "last_checked": "2026-12-03 13:42:38",
+      "last_checked": "2026-12-04 14:47:06",
       "items": [
+        {
+          "uid": "10e53c6ca99b",
+          "date": "2026-12-03",
+          "title": "Moreno, Slotkin, Moolenaar, Dingell Reach Bipartisan, Bicameral Agreement to Ban Chinese Vehicles from American Soil - Senator Moreno - U.S. Senate (.gov)",
+          "summary": "申し訳ございませんが、記事の具体的な内容が提供されていないため、要約することができません。タイトルのみからは、米国接続車両安全保障法（S.4429）に関する中国車両の禁止に関する超党派・両院合意について言及していることは理解できますが、詳細な内容がないため、正確な要約は作成できません。記事本文の内容をご提供いただければ、要約させていただきます。",
+          "source": "米議会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNVV5elFvRWxKNTdzNjZMNkcyTi1pMEFuYnhxQkFwUDFCRTU3bEUxNjVLdy1lX1VBMmVocUJXMjhTTjhJaS0xdDJNNTZvTEkzU1dQazlWcU5QN1ZocDFJSXRDbFF4cEpUX2ZqTFVOQkdWbW9CbEdCRFd2bm1PdG9YVHN5d1hyZWhtYmllU0NFc2cyZmpSYVBCSEdydENCc0RPLUhSNVkwSnZ3T0tYcnFyTkwwbFVHTmNLMUlpaWRGaWhMSnBRMEczdm0yald3ajZqSlpUSjBmeHJpSEJjcUdyYVJyREx3V0xueEJXdC1UeS01YVFCbWFIbjNCZw?oc=5",
+          "added_at": "2026-12-04 14:46:58"
+        },
+        {
+          "uid": "823518223748",
+          "date": "2026-11-22",
+          "title": "Mercedes Is Nearly 20% Chinese-Owned. Senators May Change a Car Ban to Spare It - MotorBiscuit",
+          "summary": "メルセデス・ベンツが中国資本約20%を保有していることを理由に、米国の議員らがS.4429法案の自動車禁止規定を修正し、同社の車両の販売を例外扱いにする可能性がある。",
+          "source": "米議会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVYyNWg0U3h5cFowSHQtVDJ6WVpVZFdJa1k2Q2Q5cm9kNXBNaXlMTURQV24yXy1uMDZVVVFxbzVaYTFCZGVLX1VfcUJVdDdkbV82UkE1a3lxQnI4bTF5eFlwTDN6RVMxTWNxSFV1RVBTdVIzblF2Y1p6a1pwTFd2Ri1EZE14TmFNNllUZFZNLUNVMlkyc2c?oc=5",
+          "added_at": "2026-12-04 14:46:58"
+        },
+        {
+          "uid": "e88750b37b7c",
+          "date": "2026-11-26",
+          "title": "US lawmakers reach a deal on a Chinese car ban that would spare Mercedes - MLQ.ai",
+          "summary": "米国の議員らが中国製車両を禁止する法案で合意に達し、メルセデス・ベンツなどの外国自動車メーカーが除外される一方、中国企業による米国内での自動車製造を制限する内容となっています。同法案は車両サイボセキュリティリスクに対応するための措置です。",
+          "source": "議員発言",
+          "source_type": "politician",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmlzUHVLUmhfNHJueUJUTXlQeG9rUEFHN1VhaUxYa2VIZjZJcldUbnZ1Q2FEMlpRVmhsbzJJZDAzUmllRUVaU1lNRXF4VTR5UF9hR2VscE9MenlYQnFCUTlfWk9abjA5aFBmZmJBMUhYMUlHazNLOFZReVpTaVN1c3BackNXN01MS1lGUWgzaVFjdUcwR2ozcnlmZUJzSXNoZWhvT1ZjVzdtU0ozTExYVXJzMG5BNkc3ZlNfSE1B?oc=5",
+          "added_at": "2026-12-04 14:46:58"
+        },
+        {
+          "uid": "738c23009b0a",
+          "date": "2026-12-03",
+          "title": "US lawmakers agree on China vehicle curbs - IANS LIVE",
+          "summary": "米国の議員らは中国製車両に対する規制強化に合意し、S.4429法案により中国から輸入される自動車や自動運転技術に対する制限を導入して、国家安全保障上の懸念に対応しようとしている。",
+          "source": "自動車部品業界",
+          "source_type": "industry",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSm5Fam5JSzQ1TEcwTTNYUUNIZnJ5a0ozWTJIRURDdW1hQnAtX2kzZjZWQXpMSTRkaVBKeC1rRnFLWk5nb0tZdld6eTVmRnNfX19CNHRNLWRQMXQ3UjR1RmYteEVkTmE2VWQtdzRxd3J2ZzQ3LU1XZzZlNHBseFdPY0gzRQ?oc=5",
+          "added_at": "2026-12-04 14:46:58"
+        },
+        {
+          "uid": "940f80f44780",
+          "date": "2026-11-30",
+          "title": "Connected Devices and China’s Position in the Software Stack - Rhodium Group",
+          "summary": "申し訳ありませんが、提供いただいたテキストにはタイトルのみで具体的な記事内容が含まれていないため、「米国接続車両安全保障法（S.4429）」の文脈での要約ができません。記事の本文内容をご提供ください。",
+          "source": "半導体・Tier1サプライヤー",
+          "source_type": "industry",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdlhvbE51T2p6a3ViNlZBbnJodWtJdGZrTEpGX0dsWnA1NnpIMEx4R1RyWldfN25ZNnoxZmI0TlB6RkRBS1ZrZ0l1Q282Zkx3WWctRlVWc1hyVkdFem44c1hRMVpEMnd4cHdBZ2NFNU9DU0ltNmpidXlHUTZqeWx4eWNDQUd1NlljZEdLcWRR?oc=5",
+          "added_at": "2026-12-04 14:46:58"
+        },
+        {
+          "uid": "2ea74939d150",
+          "date": "2026-12-03",
+          "title": "China Tells US to Stop Politicizing Trade as House Eyes Chinese Vehicle Ban - The Eastern Herald",
+          "summary": "中国は米国が貿易問題を政治化していると批判し、米下院が中国製車両の禁止を検討していることに対抗している。S.4429法案は安全保障上の懸念を名目に中国車の米国市場への参入制限を目指す措置と見られている。",
+          "source": "中国政府",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSWFJNk44S2NMWFcxUkVwbnhQN3BZeXRxTUVyN0liOEFKcjNTUlRtOWwtSWtLOHRadVRPcFBobVdOelJMd2FMOHN3cERoNHNma3hRdzA0d1Q3MG5tMVBwZVhuSFFDQ241cElLNnlTY2dGemNpZzE0SjNqRTM3aVB6cG9fM3NjbGJVLUhBNE9B?oc=5",
+          "added_at": "2026-12-04 14:46:58"
+        },
         {
           "uid": "38e9a4e35398",
           "date": "2026-12-03",
@@ -3960,66 +4020,6 @@
           "source_type": "official",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWdjUnlqWmJab2J1cFZPMXBMV0stZ1JkU25SeGxsaEhwbnphTlI0NzZFNE9lV1p2Y0R6LU9kQ0MyZFJsTDByTDdRX2RPS3Q0a1dxUDFHb1FoR050VzZfZTg2VmlYTXROYkJJS2lSYXVZR2YyVTZ1MlRUVGYzQlJOdF8zQ3NZTjRSOXJBTXFkOTMxRVNoTFBFOXVDQnZ0cy00WnBIcHNkMFZUeGFNX2ZwN285VFNkSG5HeXlKREJjWW0zQ3pZbXd5aA?oc=5",
           "added_at": "2026-09-05 02:27:04"
-        },
-        {
-          "uid": "a764028a90bb",
-          "date": "2026-09-04",
-          "title": "US Automakers Urge Congress to Permanently Ban Chinese Vehicles Before Adjournment - eletric-vehicles.com",
-          "summary": "米国自動車メーカーは、議会の休会前に中国製車両を恒久的に禁止するよう求めており、これはS.4429法案の背景にある安全保障上の懸念と規制要求を反映しています。同法案は、中国製電動車やその部品の米国市場への流入を防ぎ、国内産業保護と供給チェーンの安全性確保を目的としています。",
-          "source": "上院商業委員会",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcW8zcHBzYzVqaHluNDFybHNaTUZZV19oa1V2dUhHWkJHN3hEbTdFVjVJZXR0UlFuWnR0TGJNYWdZMVFTX0QtZGl5RFNSREFMYjVLdzRFelFUSVFEU0p5aV81c1V6azhsNF9maVIxM1hhMnE3X2xwZFpINGtsQVZfWFplZkJjWUhPOTRyZkRIZVA5Y1k0MW1HQXZGTWk3SUVXZmZNNERSUE1aOTNjSjVTZThWT3BpWk4tenhLaA?oc=5",
-          "added_at": "2026-09-05 02:27:04"
-        },
-        {
-          "uid": "7fc801359fae",
-          "date": "2026-09-04",
-          "title": "Automakers Tell Congress To Ban Chinese Connected Cars, Permanently - Motor1.com",
-          "summary": "米国の自動車メーカーが議会に対し、中国製のコネクテッドカーを恒久的に禁止するよう要請しており、これはS.4429法案の背景にある業界の強い懸念を反映しています。セキュリティ上の理由から、中国系企業による米国市場への接続車両参入を阻止したいという自動車産業界の統一的な立場が示されています。",
-          "source": "業界団体（自動車）",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMbjVSY2VNTWJTQW9pektIV0xIV1YtaWdMOWxTOFY2dnJZMzRXXzNSNkxqSENwcXpfVkVNZ0FSV09oQ1g2ZnlNc3VUVTBCdll2d3h4QkhIazRwSTRPcW40WFpDS0E1SU9EdlVpd0FiVTk3ZDNCM0NPRnBYT1A?oc=5",
-          "added_at": "2026-09-05 02:27:04"
-        },
-        {
-          "uid": "2ff47b7ddc7c",
-          "date": "2026-09-04",
-          "title": "GM, Other Automakers Urging Government To Permanently Ban Chinese Vehicles From The US Market - GM Authority",
-          "summary": "米国の自動車大手GMを含む複数の自動車メーカーが、中国製車両の米国市場への恒久的な禁止を政府に要請しており、これはS.4429などの規制案と連動して、国家安全保障上の懸念から中国製電動車の市場参入を阻止する動きを示しています。",
-          "source": "自動車メーカー",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWJNN2ExTElMR3F4RWtxdkZPWElicWEycEhEdTAtLUJrVElUaWswZTRXRmc1NXRfLVJ1VkVFaE9laHhuVzJzMXdqSVRBVmZ4UVdDQTEwVDV3V3FSeVJJT2NoSTZHT1lXMFpaeFNCR3ZVdnQ1YkdqRWthMTFUVm1NazdDWXlkRjFhX3lwVGdob19OZVhsYVJqbnlFczk2eG5KYjM0bG13Sm9RZkdfR09DWW1STGtFRkVZRms5OHljZ0VQSE1aZVdOQ1RB?oc=5",
-          "added_at": "2026-09-05 02:27:04"
-        },
-        {
-          "uid": "cdadfb83ac55",
-          "date": "2026-08-17",
-          "title": "Automotive Over-The-Air Updates Market Size, Share [2034] - Fortune Business Insights",
-          "summary": "# 要約\n\n自動車のOTA（Over-The-Air）アップデート市場の成長は、S.4429で規制される接続車両のサイバーセキュリティ要件に対応する重要な技術基盤として機能し、遠隔でのセキュリティパッチ配信を可能にすることで米国内の車両セキュリティ体制の強化に貢献する。2034年までのOTA市場拡大は、法案で求められる定期的なセキュリティ更新を実装・維持する能力向上を意味する。",
-          "source": "半導体・Tier1サプライヤー",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ19mZkJSTkwzcmYyR1BlSXZXU1pSSXB1NHdITnhOcEdEaklOaW1CNXVobnYwUmtzc2hiSFZpaGo0MkNQRVU3RXhRQzRIRkZPY1ZHajMtX1BHc2FpVzVCMndlSDFRRmtGa3Y2MHh4aElFMUlDcjl3LWpXXzVEcFVMX082SGtrbk12bzFMY1Vn?oc=5",
-          "added_at": "2026-09-05 02:27:04"
-        },
-        {
-          "uid": "6aa4da3de5e5",
-          "date": "2026-08-24",
-          "title": "Automotive HMI Market Size, Share & Growth Report - Market Research Future",
-          "summary": "申し訳ありませんが、提供いただいたテキストはタイトルのみで、具体的な記事の内容が含まれていません。米国接続車両安全保障法（S.4429）に関連した要約を作成するためには、記事本体の詳細な内容が必要です。記事の本文を提供していただければ、適切に要約させていただきます。",
-          "source": "半導体・Tier1サプライヤー",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13NmNSLWFYU01jTC1GUXRNV2VFM1R4bGw3QWpQTXdZRlBpRGlvT0xaX0xUUDBteGI3X1lQZlZNZVMwb3BycU43VGhsbENxMFB3eDN0emxlVDZWYXpMZ0w5bk55NDhYdy1GOW13bTY4YzdFRGd2bXlLLUVGVQ?oc=5",
-          "added_at": "2026-09-05 02:27:04"
-        },
-        {
-          "uid": "5a76a7546517",
-          "date": "2026-08-25",
-          "title": "Polestar claims it was blindsided by sales ban - The Verge",
-          "summary": "Polestarmは米国接続車両安全保障法（S.4429）による販売禁止措置について事前の通知を受けていなかったと主張しており、同法が中国系企業の車両販売に対する規制を強化していることが浮き彫りになっています。",
-          "source": "米商務省・BIS",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVTFtdWVnaXVKeTlfTllNY2dUelQxVXNuVGxyRTlBeGIxc0Z5T1o3ZFRWMEhzQzhxY0hNMEt0Z29PaU1HbERoU2lHb0c3bTVfdmFaNklMenBJaTFKcTBQejZ1SnBpektuaDVDMFJlenRJSTJtZGNJOWFDbG9weVFLc25zYkVadTFBVVhXQnhJSE9KOXlJVE9YYnVzUkY?oc=5",
-          "added_at": "2026-09-04 18:23:29"
         }
       ]
     },
@@ -4030,8 +4030,48 @@
       "description": "中国商務省・輸出規制動向、欧米政府・業界の対応、代替調達・備蓄政策を追跡",
       "color": "#1a6b3a",
       "icon": "⛏️",
-      "last_checked": "2026-12-03 13:43:08",
+      "last_checked": "2026-12-04 14:47:24",
       "items": [
+        {
+          "uid": "98ddde1afbd3",
+          "date": "2026-11-09",
+          "title": "China extends suspension of new rare earth controls until January - Reuters",
+          "summary": "中国は新たなレアアース輸出規制の導入を2025年1月まで延期することを決定し、現在の規制枠組みを継続する。この延期措置により、レアアース市場の不確実性が一時的に緩和される見通しである。",
+          "source": "中国商務省（MOFCOM）",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVo4bzYyXzJlM0RUaEJCaDNDQWZ2bzhKOFNmbzBNTnMzNW9UeGRqVm9vd0pDWkNZUnROTXVSRmZ4aFJ1ZW1SeFdfQXJhZmFOREt6R3JQa2NFb3dsa21BYkdRanpFLTdVT1JEUko5NnhTY2lTbVk4cTZZS2NvS3lSMWQ4YnpQbElVcElZMDlQNjE2cDg2VnVwZ3MySXRraGpZQUtJWndKemxDRTVlMzBF?oc=5",
+          "added_at": "2026-12-04 14:47:19"
+        },
+        {
+          "uid": "17e13adaeb9c",
+          "date": "2026-09-28",
+          "title": "How China Can Strike Back - Internationale Politik Quarterly",
+          "summary": "申し訳ありませんが、提供いただいたテキストは「How China Can Strike Back」というタイトルのみで、記事の具体的な内容が含まれていません。記事本文をご提供いただければ、中国レアアース輸出管理に関する文脈での要約を作成させていただきます。",
+          "source": "欧州委員会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RMjRJRkhWTFVndDQ1MllHV196UzhyZGdqMjdWeUhkVXRtc3lRUmFHR3VIM3h0OVZpdzM2S3IwRHR5NmYzZlRKT25PRWc5OHVCMl9fRlhod1M5ZzZCZHVlcGdGZw?oc=5",
+          "added_at": "2026-12-04 14:47:19"
+        },
+        {
+          "uid": "ef8058a65be2",
+          "date": "2026-09-23",
+          "title": "The tiny magnet maker that attracted $1.6 billion from Lutnick - Mining.com",
+          "summary": "申し訳ありませんが、提供いただいたテキストにはタイトルのみで具体的な記事内容が含まれていないため、要約できません。記事本文をご提供いただければ、「中国レアアース輸出管理」の文脈で日本語1〜2文に要約させていただきます。",
+          "source": "米閣僚発言",
+          "source_type": "politician",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazR6WlIyUTBzRDA1M3ZJcnRhRTMwaU00X1poTjVkOHU2MlNSblAxcHFwQ20tOUF5RU9BTXY1VGR0aTdla2ZxdmwtdlpOQ1J3RGl6RmpjaFlkeE9RZGRZd2dhbV96eGFkR1FXalh5dHJ2aWN5QW9MTDlCSjlkN1pWYUhtMG5qY1FCYjd5alBFaTU3RFk?oc=5",
+          "added_at": "2026-12-04 14:47:19"
+        },
+        {
+          "uid": "ddbafb65184f",
+          "date": "2026-11-10",
+          "title": "One Year After Busan: Has China Kept Its Rare Earth Promises? - CSIS | Center for Strategic and International Studies",
+          "summary": "中国は釜山での約束から1年経過後、レアアース産業の透明性向上と違法採掘の取り締まりに関する公約を十分に履行できておらず、実質的な改善が限定的であることが指摘されている。",
+          "source": "貿易・資源メディア",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3BqWHBac0pVdnQwY2lRQVlXYndZVFU0YVZNQ3pqdlNSRDUtYmVhSkFHQzlnMk41NXlXM3RXdk1YaEYwWDBtdEdsLVo3aU1nekkyWDFBdzd5T1dyWnREeWFrdC1WWlpqQ2FUTC03OUJqRVpDWEhjcXhJSHVpdlR4d05YOFZNeG5mOGsydlVJOG9KVjg?oc=5",
+          "added_at": "2026-12-04 14:47:19"
+        },
         {
           "uid": "0f372b21bbdb",
           "date": "2026-09-21",
@@ -5991,46 +6031,6 @@
           "source_type": "media",
           "url": "https://thehill.com/policy/technology/6217470-democrats-investigate-trump-nvidia-chips-china/",
           "added_at": "2026-11-13 13:39:07"
-        },
-        {
-          "uid": "bd4c4b6650e3",
-          "date": "2026-11-12",
-          "title": "Lawmakers want answers after Nvidia’s Huang steps down",
-          "summary": "本記事はNvidiのCEO辞任に関する内容であり、中国レアアース輸出管理との直接的な関連性がないため、要約することはできません。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/homenews/senate/6217057-congress-jensen-huang-nvidia-national-security/",
-          "added_at": "2026-11-13 13:39:07"
-        },
-        {
-          "uid": "694088b8f24f",
-          "date": "2026-11-12",
-          "title": "Live updates: Huang exits Nvidia; Democrat locks down Kansas governor’s mansion",
-          "summary": "このテキストは「中国レアアース輸出管理」とは関連性がなく、Nvidia CEOの辞任とカンザス州知事選挙に関する内容であるため、要約の対象として適切ではありません。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/homenews/administration/6214786-live-updates-trump-midterms-alaska-congress/",
-          "added_at": "2026-11-13 13:39:07"
-        },
-        {
-          "uid": "92b5d9fdab74",
-          "date": "2026-09-25",
-          "title": "MP Materials (MP) Faces a Disputed China Shareholder Report. Does the 3% Stake Matter? - Yahoo Finance",
-          "summary": "MP Materials がレアアース採掘大手として中国系株主による3%の株式保有に直面しており、米国のレアアース自給体制確立を目指す同社の戦略に対して、中国の影響力行使の可能性が懸念されている状況を示している。",
-          "source": "中国レアアース企業",
-          "source_type": "china",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWlVdEVqdnM0Qk5xSzZoTGpyQlhLOHRjN19weVlKaHlZRUNSWW5feHFubV84UmxMNU1VVGQyelU3V3FNWGxzY3FzZ1hiSmVHYTRjSU8zY1l4VGg4QjNKYWQ4UnVYWUpHZGZLLU84YmZmNHJkUXgtYk5EcjNEMlpNUFBSTnRnQWhDX2E2LWEtRTB4d2dkSFQ2V3d6Zw?oc=5",
-          "added_at": "2026-11-12 11:10:11"
-        },
-        {
-          "uid": "e77ec61a36ac",
-          "date": "2026-08-17",
-          "title": "Does Congress Even Have a Critical Minerals Strategy? - The Breakthrough Institute",
-          "summary": "申し訳ございませんが、提供していただいたテキストには実質的な記事の内容が含まれておらず、タイトルのみとなっているため、「中国レアアース輸出管理」に関連した要約を作成することができません。記事の本文をご提供いただければ、要約いたします。",
-          "source": "米議会",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMi1DUHhUTUFKQ1ZpNFVBUnZnUTFsWWJxYklFY0JGcEtNOWc5ZHplWmxYTExCTlUyeEV5MWNMZmQxZjU5dTVOck9HUVM0OUxXeFBmeHA4QjJEZTNkN1d5a1hkNDBOcnQ5MEV0X3R4cXE4LUVpUVdZS0k0b2E5ZU1HN2lSQzZ0Q082OUJ5dkFZWFhhd29JMi15Smd3?oc=5",
-          "added_at": "2026-11-12 11:10:11"
         }
       ]
     },
@@ -6041,8 +6041,128 @@
       "description": "下院中国特別委員会・運輸長官等の政権高官・議会が、自動車メーカー個社の中国企業との提携・技術供与を名指しで批判する動きを追跡（2026年9月フォード事案を契機に新設）",
       "color": "#8e2de2",
       "icon": "🚨",
-      "last_checked": "2026-12-03 13:43:35",
+      "last_checked": "2026-12-04 14:47:46",
       "items": [
+        {
+          "uid": "ebd9e19a4b65",
+          "date": "2026-09-18",
+          "title": "US Congress Says BYD is ‘Pentagon-Designated Chinese Military Company’ - Electric Vehicles",
+          "summary": "米国議会がBYDを国防総省指定の中国軍事企業と指摘しており、これは米国自動車メーカーとの提携が国防・安全保障上の懸念として政治的に批判される可能性を示唆している。米国はこうした懸念から、中国EV大手との提携に対する規制強化を検討している。",
+          "source": "下院中国特別委員会委員長",
+          "source_type": "politician",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHJnUlF4cHlLQXBnMUJIWmI2VjAyUnhtalp1UGpaTlE3TGQ1MHd0Tnpib0NDQTdCeFM0NkM4Ti1zSTNaUjZjRllKOE44QWpoUnJSSFlHQnJ1VW5UQmJmTDNLLVV3bDV5RmFOb2dGbFBUZWRYNlhsQzV0SUJ4MXVnQndMb2ZZbko3R2E4OE5uOUtpLUxCUTR5TkV5dXEtdndyejJ2ZQ?oc=5",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "b17e96c37396",
+          "date": "2026-09-09",
+          "title": "Donald Trump administration flags Ford Motor’s China ties as security risk - ET Auto",
+          "summary": "トランプ政権がフォード・モーターの中国との提携を国家安全保障上のリスクとして指摘し、自動車メーカーの対中ビジネス関係が政治的な批判の対象となっている。",
+          "source": "業界分析",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSDNhb21GS2pXSmxncXBwcWpYX2czVlBqT3h2VkdWUHc0MVprVlUyN3lzMkFDUXZOTEVydEFrcHE5RHp6WE9uZk5vNlJzODZRanM3WGxXajFUMUw4bXUzakRsY0ZnaXpfWk1UNEM3YkJtNTh4SnNNR0VrYXY3WnoxaWNjUC0wanhyNzJESUUwZmZWYXpndTBrTFcxcWFFNEN6ZGFnOTlKbTZ3V2ZFRHNVR0oxeVpPVE9RUUdRa0JDb2dpc3JvWDFjTUpWM3RjTlJqakl3ejBB0gHbAUFVX3lxTE44Z1FNS21YMkRPZHBjTVo0b25jVEdRbE1Qam5PaGc5eDhxSWxwYkJUWXZlOGFQdjRVSXNYQUxWU0x0em5XZmlQNy02MEViUlFsZ2d1TmQtY1NhbVVQbm9BWWxjYW5ZSmpxZzhZUTcyTW5tM2lwSFF0el92VmRQY1pwbzg2bnhVaGlGU05EWVp2TDEzeEl0ZGZVWnhVdUNQZ1Bobk5ULVZyU0NPb3MyWEhTSEc2Q0NkTU9Sb3lrUFdMS04xbWIzblJEUFhBTGNBdXhhcXlxRXNHekc3Yw?oc=5",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "7f00e0a8afe2",
+          "date": "2026-11-17",
+          "title": "House China Committee Probes Mercedes-Benz Ties - Wisevoter",
+          "summary": "メルセデス・ベンツが中国との提携について米下院中国委員会の調査対象となっており、自動車メーカーの対中ビジネス関係が米議会で政治的な懸念事項として扱われていることを示している。",
+          "source": "業界分析",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUFXWTROenI5T0xLR2xHOVRIOUx1bFhLT3BnM2t2ZUxaUFNneDZNdGxZeE5tWTBYS0VYdHBzc1hrUHVjU1dDRG9SdjgwZGZka0EtUU1CTTVYVjRBWHI2cUQ5MmswYTdvT3c5VWZkamVGbTFDWUNFbDM0V0QwOGo2MVJtRVotWWNIVnc?oc=5",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "4c662c479c92",
+          "date": "2026-12-03",
+          "title": "Stellantis considering partnership with Chinese automaker in Germany, Le Monde says - Reuters",
+          "summary": "ステランティスがドイツで中国系自動車メーカーとの提携を検討しており、この動きは欧州での中国資本の影響力拡大への懸念から政治的批判を招いている。フランスなど欧州各国は自動車産業における中国との提携に対して戦略的リスクの観点から警戒を強めている。",
+          "source": "Reuters",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDNDUzZJWVFvcTU5RFhTaUJPa3dnbjlKY1o3M3Vya2pmV2JZUDJtRUtZa1poZXBxalo3UkEzUWdNY2NGcklhckVfRGpFTzVpcENJUkR2NE9VdzAwMlZLZ0UzakpMUUZhRlVMaTluSGNQd01PdnpkNzFLQ1J4UGVySTZBVzdZRnk0c1BZSVE4RTQ4cU5MTDFVNmZoa0RBOUNqT1F5aVZBZF9mWVVjZVp3MDNyRHNWZjlaYVl0U0Jqc2l4eXdpd2c?oc=5",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "8a93e0a0ea8a",
+          "date": "2026-12-02",
+          "title": "PODCAST: Warren Buffett's legacy - Reuters",
+          "summary": "ウォーレン・バフェットの遺産に関するポッドキャストについては、記事の具体的な内容が提示されていないため、「自動車メーカーの対中提携への政治的批判」という文脈での要約は不可能です。",
+          "source": "Reuters",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUJMSW5ZTTYwMjlYTmJyVklqcTZQR2hCdS1XOTRPb1JfRGdWOU5KUTZfbnFrU1ZIazNld2xMajF6elM1cFpmWEFsYVo2SHZEWEhRekZhWHRYNWw3ZWsxYzR5NHFKVFRMTjU2aGxsZGluMEVldTB1OEpyYUtvczRrWWhiSmtUVU5hdTQ5VzJYWE8?oc=5",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "4730c92566b6",
+          "date": "2026-12-04",
+          "title": "Senators put the screws on Huang",
+          "summary": "申し訳ありませんが、提供いただいた記事の内容はNvidiaのCEOに関するスキャンダルについてのもので、自動車メーカーの対中提携とは無関係です。要約のために、自動車業界の対中提携に関する記事をご提供いただければ、ご要望に応じた要約を作成させていただきます。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/newsletters/technology/6258636-nvidia-ceo-jensen-huang-heated-testimony/",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "4ba0e5935bfe",
+          "date": "2026-12-03",
+          "title": "Rove shreds Vance over populist speech: ‘He’s not a conservative’",
+          "summary": "この記事は自動車メーカーの対中提携への政治的批判には関連していません。共和党戦略家カール・ローブがポプリスト政策を掲げるヴァンス副大統領を「保守主義者ではない」と批判した政治的な争点に関する内容であり、自動車産業との関連性がありません。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/homenews/administration/6258400-rove-vance-populist-criticism/",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "8ace159db331",
+          "date": "2026-12-03",
+          "title": "Jensen Huang endures brutal hearing: 5 takeaways",
+          "summary": "この記事は自動車メーカーの対中提携への政治的批判とは関連がなく、Nvidia CEO ジェンセン・ファン氏が中国スパイ容疑者との関係に関する国家安全保障上の疑惑について、上院銀行委員会で宣誓供述に臨んだことを扱っています。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/policy/technology/6258367-nvidia-ceo-huang-senate-hearing-takeaways/",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "eb9ce653733f",
+          "date": "2026-12-03",
+          "title": "Burgum says public land sales could go toward building new housing",
+          "summary": "この記事は自動車メーカーの対中提携への政治的批判とは関連がなく、米内務省による公有地売却と住宅建設についての内容であるため、要約の対象外です。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/policy/energy-environment/6258388-burgum-public-land-sales-new-housing/",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "a320071c4a12",
+          "date": "2026-12-03",
+          "title": "Nevada governor-elect to pay $10,000 fine for ethics violations",
+          "summary": "この記事は自動車メーカーの対中提携への政治的批判には直接関連していません。ネバダ州知事の倫理法違反に関する内容であり、要約すべき該当コンテンツがありません。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/homenews/state-watch/6258112-nevada-gov-aaron-ford-fine/",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "8a8d0f6258c9",
+          "date": "2026-12-03",
+          "title": "Watch: Trump to sign sweeping bipartisan energy permitting bill",
+          "summary": "本記事は米国の包括的なエネルギー許認可改革法案に関するもので、自動車メーカーの対中提携への政治的批判とは直接的な関連がないため、当該文脈での要約は適切ではありません。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/",
+          "added_at": "2026-12-04 14:47:30"
+        },
+        {
+          "uid": "c7a93c048035",
+          "date": "2026-12-03",
+          "title": "Congress has one more chance to make healthcare more affordable",
+          "summary": "本記事は医療価格透明化に関する米国議会の取り組みを述べたもので、自動車メーカーの対中提携への政治的批判とは無関係です。",
+          "source": "The Hill",
+          "source_type": "media",
+          "url": "https://thehill.com/opinion/healthcare/6255693-patients-deserve-price-tags-act/",
+          "added_at": "2026-12-04 14:47:30"
+        },
         {
           "uid": "b7b9b0cfae85",
           "date": "2026-11-11",
@@ -7922,126 +8042,6 @@
           "source_type": "media",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVlfNHVJQVdKWVBFUWpOSXlCLUpWQmQybmxlNmtkV2Vya19DTGg2THI5ZnJjckxKdkJWdm01M01MdkpBWWFVWkk0Q3pnLVpWb2RHUVVmaGNaZndkTi0tanJSYlJtUjFiYjlheFpoNG54V0FEMHR2Z1BGVUhDUnZZTms4N3dXY0t4UV9mXy1aTmFnbllMRWl3WUtsTzJqNFVPLUFqbkFiLXF0WFVrdWJfcTRYMzJJa2I0Rmc?oc=5",
           "added_at": "2026-11-14 14:56:10"
-        },
-        {
-          "uid": "0ede7eefd910",
-          "date": "2026-11-14",
-          "title": "Trump, Putin and Xi to meet in first trilateral meeting between leaders",
-          "summary": "トランプ大統領がプーチン露大統領、習近平中国主席と初の三国首脳会談を計画していることは、米国の対中強硬姿勢が強まる中で、自動車メーカーの中国提携に対する政治的批判の背景となる地政学的緊張を示唆している。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/homenews/administration/6220278-trump-putin-xi-trilateral-meeting/",
-          "added_at": "2026-11-14 14:56:10"
-        },
-        {
-          "uid": "8009256198b4",
-          "date": "2026-11-14",
-          "title": "Hegseth directs Pentagon CFO to transform military pay systems",
-          "summary": "この記事は防衛省の給与システム改革に関する内容であり、自動車メーカーの対中提携への政治的批判とは関連していません。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/newsletters/defense-national-security/6220214-hegseth-directs-pentagon-cfo-to-transform-military-pay-systems/",
-          "added_at": "2026-11-14 14:56:10"
-        },
-        {
-          "uid": "330d93c40aec",
-          "date": "2026-11-11",
-          "title": "US auto workers union urges Congress to keep its eye on Chinese automakers - Reuters",
-          "summary": "米国自動車労働組合がは中国自動車メーカーの脅威に対応するよう議会に促しており、中国メーカーとの提携を通じた米国自動車産業への影響への懸念が高まっている。",
-          "source": "下院中国特別委員会",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0g5TE9LQlBTenhoaVR6dkpFOUswZXNreXRXR0VHeHNlaWJYZzFIRk9vMTdVdlZYVTFtS3gyMmIxa0EySWgxWW8xbDVjU0EzTkVEZlJEZDFrWkM0ZGh0QlRKRkZJamRUbGVTWXVYeV9uM2s2ZTVJVzh1b0ZKRmJQNlp3R0RmNVg0YkI2YkVzclFDZ1dxVHh6dV82eWFIWDRjMG9DdkRYMWJveGRVTHJUWC1ZVmZxalQyRmNqWTBBb3RVdHJRZDh3aFJxOUQ2S0E?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "0b38583dc268",
-          "date": "2026-09-08",
-          "title": "Trump administration blasts Ford’s business deals with Chinese firms - The Mighty 790 KFGO",
-          "summary": "トランプ政権がフォードの中国企業との事業提携を批判していることが報じられた。米国の自動車メーカーが中国との経済関係を強化することに対して、政治的な対立が生じている。",
-          "source": "下院中国特別委員会委員長",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcW9YZ21CQ3hRYzd5YjlZdHFPeUJIdm82T2NTYjNETktNMHYyTnBQUExmcWFBcUIwMzZCbDlxUC1RNk9GdFU0ZU9kQncwNDFTWWdvMnY4YkxkbWtxZlJ2b25CRmFPSl9mSEFfSEhwX3FvbjJmbUVuM3BKUkZabi1KcHV6ZTFTalRwaGFDdFpNQkVYMzlid1lfQ1k1OA?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "5b2e083d2ff5",
-          "date": "2026-09-08",
-          "title": "Duffy puts Ford on notice over China ties, warns of security concerns - Fox Business",
-          "summary": "フォード自動車が中国との提携関係を深めていることについて、米国の政治家が国家安全保障上の懸念を理由に警告を発した。この批判は、自動車メーカーの対中提携が米国の政治的・戦略的利益と相反する可能性があるという懸念を反映している。",
-          "source": "運輸長官",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2RtcHlGVHowNm85NjBCQ3lfX2ZSMWlTVmc4azFFbDNBV3JVamljdG1ZRV9JMkh5YXFldl95VWxlaVFnWWUxbFl5blJ4YkMydzg4alhNbmItUnhrd184ckpLU1pHN2IwX2gwaXRlRVdNZ3hYZVBJWjV0VzI2UFlBekx3QXB4NFhnZHhhSnBtY3NFZTBFZ3QzcGNNeFd6SVHSAaQBQVVfeXFMTzhCeWx5TDZhMXllamJVb25CRkF4TnYtTnBsNU9jMjIyc3VQMkg0VmtYSk5KMUJ5ci03LVBiWnVWS0lLdUdqOHp4TXRfMkI0U29kLWhtZTFOejlYamxQdmdKTE1RMXBWT0VnVmpaX0wtR0l0T0RTUkxvX3ZmZ2ZyQm1FeW5DV2tWdERyNWZaelloREVlVEtoaTdCa2xyYjNybFhVN3M?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "dcdca333c418",
-          "date": "2026-09-09",
-          "title": "Ford: Duffy criticism over deals with China ‘wrongheaded attempt to capture headlines’ - The Hill",
-          "summary": "フォード・モーターはダッフィ下院議員による中国との提携に対する批判を「見出しを狙った的外れな試みだ」と反論し、同社の中国事業戦略の正当性を主張している。",
-          "source": "運輸長官",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BRUhOU1docF9hbU9qc1ZtMWRLS3pLbExBb2ZWY1FsbV9WeVA4SGFYZjJQWVlsQXQtRm5MT3NxSlZkMVZiNzdTMUxoNG9YbHZuR0xTVHNwMEdQSkFJVERMWU1HWURkbTNfUk51VmNYNjFkQkt0TGlNOdIBfkFVX3lxTE9QMFVHaUx6Rm4xWG5wY0FhT3VnVDNuNjFCT1BTN19uLUJkMTdZUUhTR2VFeEhxczRFWXozaDhWTUNBdkh4TXZjUHdlME5oa19kMmpkempSblFoZ2N6OEJiZjJ6SmNOdDc2Q3M1UkxLOC1lTGZhNmVCRlpKSXBqZw?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "805d2c5c020e",
-          "date": "2026-09-08",
-          "title": "Ford responds to federal government telling it to cut back China ties - The Detroit News",
-          "summary": "フォード・モーターは、中国との関係を縮小するよう米連邦政府から指示を受け、これに対応している状況を報じた記事である。米国政府は自動車メーカーの対中提携に対して政治的な圧力をかけており、フォードはそうした政府の要求に応じる姿勢を示している。",
-          "source": "運輸長官",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaWNTaDZBSTlBeTdPNm1nVno2c1BFWmlzNEtUY2Z5dVFoaGkxOFhxeHJyYlEydDJMTkNfcUtEV3ZCVkM0MHhhWlBDa1VkbmtoUlRPdFhMZDlobmVmMHJGbHVvYWZGWUs4VkhtaHpSLWVocm9xM1BpN2JLMzNhcWZManJUd0tfMEZZUi1tc1FUclRxUktIay0yUXpHZXF1UUVfY1NyYnNNcERzeDMwT1RCUGJUZ3hiNmRFMVM0c3FuLTZteTlPS1h0RnlaZGI2SjZId0htZU5XcGsxSU4ybzNBSi16dks?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "dca555f2bd79",
-          "date": "2026-09-21",
-          "title": "The four issues our experts are watching ahead of this week’s Trump-Xi summit - Atlantic Council",
-          "summary": "申し訳ありませんが、提供いただいた記事の内容が表示されていないため、要約ができません。記事の本文をご提供いただければ、「自動車メーカーの対中提携への政治的批判」の観点から要約させていただきます。",
-          "source": "トランプ政権高官",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcFctOTVXNjZOQlVtRVI1Uk1vcllaQmxicTllVEtGNTQ1MnEtMTR3UnRBS1FRZGJ3OFp5MU9URzRxRGthamUxaGFlWERhTFMwRnhzdzg5VDNNS3UwVE80OUVZblU3X3RyTlFGM0p6WWdvdFRTQURzdko3OEdOMDAyRURhcmZxeEdxOWZWaHpGVEx5VVlWUDR1d183RzM4VU1DdnNzcVNqcmFWcmJGY3pXRVc5ejJveUh1ZUpEZkl0MkZVMWJOV3N2Qw?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "7060ff373616",
-          "date": "2026-08-21",
-          "title": "As battery needs shift, automakers rethink supplier partnerships in search of long-term benefits - Automotive News",
-          "summary": "# 要約\n\n電池需要の変化に伴い、自動車メーカーが長期的利益を求めてサプライヤー パートナーシップを再検討しており、これは中国企業との提携を見直す動きにもつながっています。",
-          "source": "米系自動車メーカー",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnNFVnMzdVZoOGVBNnRLWEx4aHpDdGFaZ19kbG85S1g0aThhbUJ0cXpJZm4xX0Y4d1ZOUHhaazFURWZvNDk5aTNhZkY0Nmo5M2VMSXZZQmU5b2UyMTQ2MDNzQ01KRWtPZFdKN2NyaV9XYjV3UmM0MTNGUm1tRlFRU3VpeHpEdw?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "0ae4e15f02c1",
-          "date": "2026-09-09",
-          "title": "Ford faces federal pressure to cut China ties as U.S. auto scrutiny intensifies - Car Dealership Guy News",
-          "summary": "フォード・モーターが中国との事業関係を削減するよう米国政府から圧力を受けており、米国による自動車産業への監視が強化されている。これは米国が自動車メーカーの対中提携に対して政治的・規制的な懸念を高めていることを示している。",
-          "source": "業界分析",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFVOUzNUUUlWd0NvU016UFd3RGpSR0ZPc2ZqbjNLZVFVTENrUjUyakE3c19ocy1PWFE2ZVdrR2ZTZ3h6ZzM1MmlQelk1Wjh2djU1alQ0YTV5QzFjQy15MnNZSEt0Q1ZUY0NHN2haNmVnc1FPajBZc2ZpYTdFdktEZC1nZk5hZGtnbjhjcmdVWW85SGRtTGJyb1laZUpvR2ZjeEh4WTBrR1VyN0twZkhjNTJGUnRWTTdJWm9QbU1MOA?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "f91d9b2ac81b",
-          "date": "2026-09-09",
-          "title": "Trump Administration Urges Ford to Immediately Cut China Ties - Autoblog",
-          "summary": "トランプ政権がフォード・モーターに対して中国との関係を直ちに断つよう促しており、自動車メーカーの対中提携に対する政治的圧力が強まっている。",
-          "source": "業界分析",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDBLcXpPWmMya0ZIbWpmM3pOcWFlcmNnekdjc2ViaEN3RnZZMmFnU1RTTFgyVjJDWVJUMkhBS01pX2NFV19mSjBlYlF2Y1pmX090T2p1ZjBrSzJMRGprb3kzSS1hN3NwemhvMDVvUmlWek1LUzhRZDh3NkZmdWZwSUJIOXktWVczd3FESXlmS3VSaklMOUE?oc=5",
-          "added_at": "2026-11-13 13:39:28"
-        },
-        {
-          "uid": "2f61ce123b92",
-          "date": "2026-11-04",
-          "title": "Crypto tracks stocks higher after Democrat midterm wins - Reuters",
-          "summary": "この記事は暗号資産市場とは無関係であり、自動車メーカーの対中提携に関する情報は含まれていないため、要約対象として適切ではありません。",
-          "source": "Reuters",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMUFUdUF2M1VTUGNuNjdfek4xeXZfV0ZOd2lzTEZWQ0p4ZW1xRHlpYTYxamhrTF81Qm5fdVQyZGlEVjFLck5YU01kMkZwTEFXZlVpSk9RRHVVVEN2Y05ja29QVHA4Z2tBRXhLS1g2X1lmb1NFclZWZnFueC0tNURqamN0TUxyWExHV1BuN3lmc2hVOUhaNG5Ga3g5MGxUWDBuMEFaZ0ZXV1lGRTMwdWVnM3EwSQ?oc=5",
-          "added_at": "2026-11-13 13:39:28"
         }
       ]
     }
