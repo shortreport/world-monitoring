@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T02:54:53.787857+09:00",
-  "article_count": 51,
+  "generated_at": "2026-12-16T18:59:27.161812+09:00",
+  "article_count": 27,
   "projections": {
     "senate": {
       "r": 44,
@@ -8,8 +8,8 @@
       "tossup": 0
     },
     "house": {
-      "r": 180,
-      "d": 255,
+      "r": 215,
+      "d": 220,
       "tossup": 0
     },
     "governor": {
@@ -19,81 +19,41 @@
     }
   },
   "key_developments": [
-    "Democrats achieved a 'blue tsunami' in the 2026 midterms, winning approximately 14 percentage points in the national House popular vote—a swing of over 15 points and the second-largest for any out-of-power party since WWII.",
-    "Democrats flipped nine GOP-held Senate seats to secure a 56-44 majority, including significant wins in Ohio (Kristina Knickerbocker over Mike Turner), Mississippi (Scott Colom defeating Cindy Hyde-Smith for the state's first Black senator since Reconstruction), and Alaska (Mary Peltola over Dan Sullivan).",
-    "Trump's approval rating hit historic lows, and Republicans experienced internal recriminations, with Trump's midterm strategist James Blair acknowledging deeper structural problems beyond tactical issues.",
-    "Democrats made historic gains in traditionally red states, including sweeping all statewide offices in Texas and flipping Wisconsin back to a 'blue state' according to former GOP Governor Tommy Thompson.",
-    "Lauren Boebert was ousted from Congress after years of scandals, exemplifying broader Republican losses linked to individual candidate vulnerabilities and Trump's unpopularity."
+    "Democrats achieved a 15+ point swing in the House popular vote margin and won substantial majorities in both chambers of Congress, described as a 'blue tsunami' and second-largest swing out of power since WWII.",
+    "Democrats flipped nine GOP-held Senate seats, giving them a 56-44 majority with Mary Peltola defeating Dan Sullivan in Alaska.",
+    "Republicans face significant 2028 headwinds with Vice President Vance and Secretary of State Rubio trailing Democratic candidates by double digits in early presidential polling.",
+    "Wisconsin shifted from purple to blue state status following Democrats' 2026 midterm victory, with former Republican Gov. Tommy Thompson acknowledging the state's realignment.",
+    "Early 2028 presidential jockeying has begun with AOC deciding to run for Senate, Jon Ossoff leading Newsweek's power rankings, and Gov. Pritzker and Gov. Hobbs positioning themselves through strategic political investments."
   ],
   "key_races": {
     "senate": [
       {
-        "state": "OH",
-        "incumbent": "Mike Turner (R)",
-        "party": "D",
-        "rating": "likely-d",
-        "label": "Ohio 2026",
-        "note": "Kristina Knickerbocker defeated GOP Rep. Mike Turner after he won by 18+ points in 2024, marking a dramatic swing."
-      },
-      {
-        "state": "MS",
-        "incumbent": "Cindy Hyde-Smith (R)",
-        "party": "D",
-        "rating": "likely-d",
-        "label": "Mississippi 2026",
-        "note": "Scott Colom won narrowly over incumbent Hyde-Smith, giving Mississippi its first Black US senator since 1874."
-      },
-      {
         "state": "AK",
         "incumbent": "Dan Sullivan (R)",
         "party": "D",
-        "rating": "likely-d",
-        "label": "Alaska 2026",
-        "note": "Mary Peltola defeated two-term incumbent Sullivan despite Trump carrying Alaska in 2024, flipping the ninth GOP seat."
-      },
-      {
-        "state": "TX",
-        "incumbent": "Ted Cruz (R)",
-        "party": "R",
-        "rating": "lean-r",
-        "label": "Texas 2026",
-        "note": "Democrats swept all statewide offices in Texas; Cruz pledged 'Texas will be red again' amid suggestions it could be a 2028 battleground."
-      },
-      {
-        "state": "GA",
-        "incumbent": "Jon Ossoff (D)",
-        "party": "D",
-        "rating": "likely-d",
-        "label": "Georgia 2026",
-        "note": "Sen. Ossoff won a commanding reelection victory with a broad coalition, drawing 2028 presidential speculation."
+        "rating": "safe-d",
+        "label": "Alaska",
+        "note": "Mary Peltola defeated two-term Republican incumbent Sullivan, giving Democrats a 56-44 Senate majority."
       }
     ],
     "house": [
       {
-        "state": "CO-03",
-        "incumbent": "Lauren Boebert (R)",
+        "state": "WI",
+        "incumbent": "Multiple",
         "party": "D",
         "rating": "likely-d",
-        "label": "Colorado District 3",
-        "note": "Lauren Boebert was ousted from Congress after years of scandals tanked her re-election bid."
+        "label": "Wisconsin Districts",
+        "note": "Wisconsin flipped from purple to blue state in 2026 midterms, with former Republican Gov. Tommy Thompson confirming the state's realignment."
       }
     ],
     "governor": [
       {
-        "state": "TX",
-        "incumbent": "Greg Abbott (R)",
-        "party": "R",
-        "rating": "likely-r",
-        "label": "Texas Governor 2026",
-        "note": "Democrats swept all statewide offices in Texas, potentially threatening Republican control in the governor's race."
-      },
-      {
         "state": "AZ",
         "incumbent": "Katie Hobbs (D)",
         "party": "D",
-        "rating": "likely-d",
-        "label": "Arizona Governor 2026",
-        "note": "Gov. Katie Hobbs won a second term against Republican Andy Biggs, citing contrast in values and Trump's unpopularity."
+        "rating": "safe-d",
+        "label": "Arizona",
+        "note": "Gov. Hobbs won reelection in battleground state and was chosen to lead national Democratic governors' election efforts."
       }
     ]
   },
