@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 21:00:03",
+  "generated_at": "2026-12-26 04:38:59",
   "themes": [
     {
       "id": "iaa",
@@ -8,7 +8,7 @@
       "description": "欧州委員会・欧州議会の審議動向、EU要人発言、欧州メディア論調を追跡",
       "color": "#003F8A",
       "icon": "🇪🇺",
-      "last_checked": "2026-12-25 20:58:56",
+      "last_checked": "2026-12-26 04:38:07",
       "items": [
         {
           "uid": "86d75701aacc",
@@ -2019,7 +2019,7 @@
       "description": "米議会審議・トランプ政権動向・業界団体意見・中国政府反応・メディア論調を追跡",
       "color": "#B22234",
       "icon": "🚗",
-      "last_checked": "2026-12-25 20:59:07",
+      "last_checked": "2026-12-26 04:38:16",
       "items": [
         {
           "uid": "b28de38a348b",
@@ -4030,8 +4030,148 @@
       "description": "中国商務省・輸出規制動向、欧米政府・業界の対応、代替調達・備蓄政策を追跡",
       "color": "#1a6b3a",
       "icon": "⛏️",
-      "last_checked": "2026-12-25 20:59:51",
+      "last_checked": "2026-12-26 04:38:51",
       "items": [
+        {
+          "uid": "6b06cc9caec4",
+          "date": "2026-10-21",
+          "title": "Tokyo's reported appeal for US help over dwindling yttrium stocks won't work: expert - Global Times",
+          "summary": "日本がイットリウム在庫枯渇に対して米国への支援を要請したとの報道について、専門家は中国のレアアース輸出管理下ではそのような試みは効果がないと指摘している。これは中国がレアアースの供給を戦略的に管理していることを示す事例である。",
+          "source": "中国商務省（MOFCOM）",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XdUNTRW9mb3hwWlJrVWxtRnlDNWU5UUp4aGxKY2ZpZm9fTXdUVWdJNFdMWnZuVVEtTkZENnZSS0pUYzd6UnNsTGF3aTQ0ZHlVVWRQU0RJSzN1UEtVVGtyYjdR?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "52b0cb28db0b",
+          "date": "2026-12-23",
+          "title": "China fines Japanese companies over exports of critical mineral for military technology - Japan Today",
+          "summary": "中国は軍事技術に利用される重要鉱物の輸出に関わった日本企業に対して罰金を科し、戦略的に重要なレアアース等の資源管理を強化している。この措置は中国が重要鉱物の輸出規制を通じて、地政学的影響力を行使する意図を示している。",
+          "source": "中国輸出規制",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY0JuU0tmWXdXeTlqZDZ0WkI2RWdDSWtKU3NiaDFvVDhNT2hvc3hQQ1VPOHhiRG5qTm9na3htUnR5UEZreVFDR19McVREYS0zQmwyMUJwRHV4Wk11VWZiOFBiaWhHaHdxZzdabkdFMlpwYVVuQkFxTWlMNXdzWTNpbFJrSTZ0ZlpBamhVeDdQcGpQbGFlMXlmZVV6d3E4eGNSU2xDV0ZaUDFZUl9QdFkxbHZoOTVHYWRmb05PMXlmU1p5UXNFTVNN?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "4f46a9edc22b",
+          "date": "2026-11-12",
+          "title": "China Rare Earth Group Orders Tighter Executive Oversight Across China's Heavy Rare Earth Supply Chain - Rare Earth Exchanges",
+          "summary": "中国レアアース集団は、中国の重希土類サプライチェーン全体にわたる経営幹部による監督を厳格化する指示を発令し、輸出管理と供給チェーンの統制を強化している。この措置により、重希土類の生産・流通過程における政府の管理権限が一層強化される見通しである。",
+          "source": "中国レアアース企業",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdktXYVFEcWc2cXR1OTdMcFllLUF2RTVEbGoyUmF2YnUtRkY1U2JNTV81REwyR1ZHRDRIcXJiY1J5TjVmOWUwYkxveHZON3FrSmh1SVpxa091VGJCY3I0QkJtOGRSS0xraURnd2lFcml0VVJHNlZqa3ljVEo3aE43ag?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "c2cb2d8207dc",
+          "date": "2026-11-16",
+          "title": "China's top rare earth firms' profits surge on supply caps - Reuters",
+          "summary": "# 要約\n\n中国の大手レアアース企業は供給制限により利益が急増しており、これは中国がレアアース輸出管理を通じて生産量を抑制し、国際市場での価格上昇と自社の収益性向上を実現していることを示している。",
+          "source": "中国レアアース企業",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWE0c2x0ZU5WRUdQZGxCSXFfQU5lenV4TGtPTE9yT3R3WlJvRnE5dlBabzZMTklhZHhSTWpxV2RjLVlSN0gtWkZKN25EMzFfWEVLZzlPVkFtbkdEZnFtM1NZMVFvMVJoN01sS01hOEU2VC1iMl9mdXlRYzNreGhKMzV0TmlRSVJiUmVNaTJqMzI3YWE2QzVMTkN6ZmtHNzd0OEZRaQ?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "a45d4a28fe6f",
+          "date": "2026-11-21",
+          "title": "Two Chinese copper smelters blend concentrate overseas to boost supply, sources say - Mining.com",
+          "summary": "中国の銅精鉱製錬業者2社が海外で精鉱をブレンドして供給を増やしており、これはレアアース等の重要鉱物資源に対する中国の輸出管理強化に対応するため、サプライチェーン多角化の一環として機能している。",
+          "source": "中国素材大手",
+          "source_type": "china",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFdtWTRWSEpEMXBfMURlMHFCNUMwSC1vNTRaRGh2ZGVlUjAxRzFZemV1U3VJOHV2Rk5kb2oycURvRThlNDhDaGFkOGxYNmZoMDFTUFpEM2ctM3FKWmc4Q1A3U292UnZNX21wZm12Q3QwYUpkWVA5Wjl0T1hTQ19SSFp4czVVaUk3VGNFUW5SMU8za2I5WjdNMVFvekJ0cE16NzlzMEctRVdSR1A0T3VJ?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "0980a76d10d6",
+          "date": "2026-12-24",
+          "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension - Bloomberg.com",
+          "summary": "米中貿易休戦の延長を受けて、中国がレアアース輸出管理を緩和する可能性が低下したため、レアアース関連株が下落した。米中貿易摩擦の緩和により、中国による戦略的なレアアース輸出制限という懸念が薄れたことが背景にある。",
+          "source": "トランプ政権",
+          "source_type": "politician",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "220294eb7042",
+          "date": "2026-12-24",
+          "title": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It - 24/7 Wall St.",
+          "summary": "トランプ大統領が中国との6ヶ月間の貿易休戦を確保しましたが、米国議会がすでにそれを台無しにした可能性があり、これはレアアース等の戦略的資源の輸出管理規制強化につながる可能性があります。",
+          "source": "米議会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUlnYjlldl9SbmpLLXREdEFmZXBXWWRvQnNudkpYMWNneENOZ0FodHFpREVLUi1KbG41anhqMEQ4UGNmSmxES3VYOW4xU3RzSTdaMmlqbkNpdzA3b21abzdTWDZiVmNIMDd2aE5yc2VUMkN3MWlEODFXa1BtaU1Ka25FRV9JcGctLU5DUllkN25OYWo4M1l0RkRjS1lwQmdDS0kxS2hDUzJtYlM5eXJuQ2RiOElzMExlSlJj?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "5f2693fb0564",
+          "date": "2026-12-22",
+          "title": "Here's how China can hit back at US over new AI chip restrictions - Business Standard",
+          "summary": "中国はAIチップの輸出規制に対抗する手段として、レアアース供給の制限を活用できる立場にあり、これは米国の技術産業に深刻な影響を与える可能性がある。中国がレアアース輸出を管理・制限することで、米国の報復措置に対する強力な切り札となり得る。",
+          "source": "米議会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUjYyUTBlVm5iQUhBMTI0d1BDRzNiUTJiRzZlcUVmXzU5LUFyTWtlYXdZa2JnOF93bjc3Unl2VnZFZTUzNW00aW52VnhwRjQwc1VkVXNsM3Zqc1pjZnZIRnlOaHFwRGZ0TEJNaUdvRnlhMnpEY05rbzJkc1NkMnI3Q0tQOXR3bDlmdm1YT05IYTM5UzNWSThrWjFEN2tHdi1nZmRFR0ZoN2Y1d3JpVjNBdE5ITXJpNmxLbU03aE5fWVNvOU13V0FkNjFn0gHPAUFVX3lxTE9WQ0VyS3N5WU0wQ1JtdmJ3WW1FOUs3RkR3dVJoSV9uUWJhZC00U21OcDF3Vmx4X1daUnh6TS15QUxpRy1yMTEtbzk3XzhmODJWaThhNncxX2dIRG10bUNZVkdKSWNwcjdmZzBOaW5hOHI5WmxVdElrcU1XbzYzNVpJdDV0VkVLM2NKcGRfRWxJMGRmdnNlcmlyZl9DQUdLTXdYODVCQkZTMl9WUjA2Z3k5M0diSzN4R1JhNXNJTVBFQ3RtNEhuQ0VDSXJQZXVaZw?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "cb12bdcc5fc3",
+          "date": "2026-12-16",
+          "title": "Trump's Pentagon Gave $750M to Newly Created Firm and Won't Reveal Who Owns It - inkl",
+          "summary": "この記事は「中国レアアース輸出管理」との直接的な関連性が確認できないため、適切な要約ができません。記事内容がトランプ政権下のペンタゴンの契約に関するものであれば、中国レアアース問題との具体的な関連箇所をご指摘いただければ、改めて要約させていただきます。",
+          "source": "米閣僚発言",
+          "source_type": "politician",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTkxfd29ZT2hYU0hsWFQ1WDlpbHhTdzJVamdmMHVQcHNxVlR1c2duTk51dHE0QUtrLW42b0lxTnJldmNRdFp5SngyRE9idnhuVVBzMVZ5WHJfSjdwSXZTNGJmck03VXNFTHdEZVNBMEpUQVg1a1d6dlpTaExVN28zODViUHdRNlJrM3JDb1oxSTR6TTV3U2dSRHgtOUpBZVpWbDdN?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "88442c699d5d",
+          "date": "2026-11-02",
+          "title": "China vs Ex-China Dysprosium Oxide Prices 2026 - Rare Earth Exchanges",
+          "summary": "中国がレアアース輸出管理を強化する中、2026年のジスプロシウム酸化物価格は中国産と中国外産で大きな価格差が生じており、中国の輸出規制がレアアース市場の価格構造に直接的な影響を与えていることが示唆されている。",
+          "source": "業界団体",
+          "source_type": "industry",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUJvTHhRVmJIZ0s4Y0ZSR20zSHMtS29Mci1ubnV5QzJMSGF5TkYzdGx3UnNHQ2pMa0pXT19jSzFHWi13VkJtc25VX2FkTVBHUXZHMFQ0QmVBejVhclNqNUE0eXFRZXBaMzBjaGFLcFRTZEE2aVlkMmF6UUgwLW94NF9R?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "b5ff4b0ca119",
+          "date": "2026-10-05",
+          "title": "How rare earth users can navigate the US’s mine-to-magnet strategy - ING THINK Economic and financial analysis | ING THINK",
+          "summary": "申し訳ございませんが、提供いただいたテキストにはタイトルのみで具体的な記事内容が含まれていないため、「中国レアアース輸出管理」に関する文脈での正確な要約ができません。記事の本文をご提供いただければ、要約させていただきます。",
+          "source": "欧米レアアース企業",
+          "source_type": "industry",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVU1ZE5IVERiZ1Fwb09talY4dWotNVNvRmZuRnBKMjBPOTh6ZmhrMVktRWdvcDFKOUI4bjRnYlVQdmhrNVNrYloxLXpwSm9tZWVNc0FpdUo0VmFMWmU4UjVJQjVzbThJNkIxdXNTTkRaaHJmX1FOQUlQQXZrbHktN3M5Yk1nNGFnbk9fN2VnSElxS2ZxUUR1MHhYbEZfdw?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "f5d223a92902",
+          "date": "2026-10-19",
+          "title": "Japan ‘months’ from running out of critical rare earth as China squeezes supply - Financial Times",
+          "summary": "中国がレアアース輸出を制限する中、日本は特定の重要なレアアース（ジスプロシウムなど）の備蓄が数ヶ月で枯渇する危機に直面している。日本は供給源の多様化とリサイクル技術の強化により、中国への依存を軽減する必要に迫られている。",
+          "source": "防衛産業",
+          "source_type": "industry",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdGJDTEN3Z09DeWNoSlBtNGNOWnBCNDNHbHJjbVpBeHNRX3FpVjA2SnRuNFVvMXVYeGU3eVdqT0s3RjFkeHV5bmY0ZjQ5TUVweWFRNk1xTTNJbjBkTzNNTllPdVpHVzZZUDAwSjZ2WmN1b1E3M2wtTUVHQVM5c20tNk5teFY?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "fe454562fd09",
+          "date": "2026-10-21",
+          "title": "China’s Export Controls: Implications for India - Drishti IAS",
+          "summary": "中国がレアアース等の輸出管理を強化していることで、インドを含む世界各国の産業が供給不安に直面する一方、中国による地政学的な影響力行使のリスクが高まっている。特に、レアアースは電子機器や防衛関連産業で必須の資源であるため、各国は中国への依存度低減と代替供給源確保を急務としている。",
+          "source": "メディア分析",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazhSbVBXTjJxcDdzWHd6SkZIbk9TU0FWcUcySktYYnI5Q3dmcjM1WkpxX3lHekd4SGh1VFQ3bnQzVEtYZmZmSzRpbDdVVU9rb2xNSnZKYm9sY1R0UHJUQjQ2QmViSi1EVm5HMFM2QkE4S1FyZ1Y0d09JTjRtR0s3SWlGM09NRzRvY3JyYzBMYlVQeVBMOF9uZ0dTTXNaNVRKbHJzdVBQZm9OUQ?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
+        {
+          "uid": "eee052b5d07b",
+          "date": "2026-12-24",
+          "title": "US and China agree to extend trade truce by six months - BBC",
+          "summary": "米国と中国が貿易休戦を6ヶ月間延長することで合意し、これによりレアアース関連を含む追加関税の実施が一時的に回避されることになった。この延長期間中に両国は交渉を継続し、レアアース供給チェーンを含む根本的な貿易紛争の解決を目指す。",
+          "source": "貿易・資源メディア",
+          "source_type": "media",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+          "added_at": "2026-12-26 04:38:31"
+        },
         {
           "uid": "f511bca32f22",
           "date": "2026-10-02",
@@ -5891,146 +6031,6 @@
           "source_type": "media",
           "url": "https://thehill.com/opinion/international/6289982-near-global-economy-coalition/",
           "added_at": "2026-12-21 03:12:21"
-        },
-        {
-          "uid": "142e460045b7",
-          "date": "2026-11-09",
-          "title": "China Extends Suspension of Rare Earth Export Controls Until January 2027 - Shanghai Metals Market",
-          "summary": "中国は、レアアース輸出に対する輸出許可制度の停止措置を2027年1月まで延長することを決定し、当面の間、レアアースの輸出規制を緩和したままの状態を継続する。",
-          "source": "中国商務省（MOFCOM）",
-          "source_type": "china",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0xVX2w0aDhDOGo5SFF6LTZJVkVTNFZpNDJLd1VLaTFVbVhyYmpSeWM3cjdwWDFXLXdhY1IzWElNZExKNTVFMXRudF9ydm40VXdvSVl3YmEycXpGQmZUb2I3UjlZQ0Vla2doSHFhLUduNzRPX3pWbmtBcWFJMWJQYkFPNTFXWnItb09mZlJreWFTNGFpaDZBYWpEZnAtY0N4R1JVeDdLSFNaX0xYb2psTVU0aHJqUm83Ul9vSFpEdk94OWJ5UGxSdDdBUFJNX19LdHF4Z3diVDJGaEpYWm9XNmJ3?oc=5",
-          "added_at": "2026-12-20 19:38:54"
-        },
-        {
-          "uid": "ddbafb65184f",
-          "date": "2026-11-10",
-          "title": "One Year After Busan: Has China Kept Its Rare Earth Promises? - CSIS | Center for Strategic and International Studies",
-          "summary": "中国は釜山での国際公約から1年経過後もレアアース輸出に関する具体的な約束を果たしておらず、輸出管理政策において実質的な改善が見られていない。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3BqWHBac0pVdnQwY2lRQVlXYndZVFU0YVZNQ3pqdlNSRDUtYmVhSkFHQzlnMk41NXlXM3RXdk1YaEYwWDBtdEdsLVo3aU1nekkyWDFBdzd5T1dyWnREeWFrdC1WWlpqQ2FUTC03OUJqRVpDWEhjcXhJSHVpdlR4d05YOFZNeG5mOGsydlVJOG9KVjg?oc=5",
-          "added_at": "2026-12-20 19:38:54"
-        },
-        {
-          "uid": "a3a678364aeb",
-          "date": "2026-12-20",
-          "title": "Securing the Critical Mineral Supply Chain - U.S. Naval Institute",
-          "summary": "米国は中国に依存するレアアースなどの重要鉱物サプライチェーンを多元化・強化する必要があり、このための戦略的投資と国際協力が国家安全保障上重要であることを述べています。",
-          "source": "米国政府",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEwwMjhRMWU1Z0h1ZFUzMXJ3Tnd5WDNGdHNpQTVYSmxqeHJHUU1fWDE3RHh1UHNmano3Q0pMam91TllXRUc2MDNvNXc1NkxZTGliQmt2VDJOOGlmYTBSWFBQdEhzemlabVc1ellUaFFiZ3Z3NmFkT0ktaUJIYkJ1eEhCazlhbm1WWHZQMlFjeDZUMVo3S3Rjd0pERjJQaVo2?oc=5",
-          "added_at": "2026-12-20 19:38:54"
-        },
-        {
-          "uid": "ada1ae562d49",
-          "date": "2026-12-19",
-          "title": "Rare Earth Metallization: China's Share and Western Rivals - Rare Earth Exchanges",
-          "summary": "中国はレアアース精錬・冶金分野で圧倒的な市場シェアを占めており、西側諸国がこの分野での自給能力を確保するために競争を激化させている。中国のレアアース輸出管理は、精錬技術の独占を背景に西側諸国の産業競争力に大きな影響を与えている。",
-          "source": "欧米レアアース企業",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlaExCSUVvRWk0dHZpTmdVSEFGRG1yalVkQWtkbFB3TWpPWnBxSUdXcThoMU9DMDJXZ183b1JhZDktUHRfc0pXcUNYNTJscnE4THdsMmdkODVjZG1kR29QT0FuU1dkd001bDNoVE1jeUJYaWgzZ09CVURqWGk?oc=5",
-          "added_at": "2026-12-20 19:38:54"
-        },
-        {
-          "uid": "a5bdcfad98d2",
-          "date": "2026-12-16",
-          "title": "China’s Economic Leverage Holds a Strategic Lesson For India - TheWire.in",
-          "summary": "中国がレアアースなどの戦略物資の輸出管理を通じて経済的影響力を行使していることは、インドを含む他国が中国への経済的依存を減らし、サプライチェーンの多様化を進める必要性を示唆している。",
-          "source": "貿易・資源メディア",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3ZNT0p5cWxjOFJFelo1a2ltM2hPbEdKeXB0ZDJIUU9GZnhWb2xCTWUxVVFpTHlmZUM0T3g0NlhpckpRUXM1QUNHU1NFNjNpUUlZYWo4dUpQUGNhWHV0SjJZSUloQURqY3hNTTJSMC1XRHFWZEdyRGJWYzctcGJ5dGk0a3RTa2JnUDRoQk5qTHFaUW1CU0xv0gGiAUFVX3lxTE9uekx2em5mcnBRX2RRcEpBMVgxMFR4V01uRlA3V04wOWRkMHNOcGZ1VjVyRG1tN3lfWXk3cmREUUNQWmpuOFk4TzhnVkwtU1had1IzM21fLWdKd3lqQVloNldVeVRGckVySTRHNlE2azU1ZDdvZThaVHRLdDdmbXZjd2xQWjhGdHBPOUhJeGU4dUl3aHUwZEZydXVuT3RKa0tFUQ?oc=5",
-          "added_at": "2026-12-20 19:38:54"
-        },
-        {
-          "uid": "f46291a06f36",
-          "date": "2026-11-14",
-          "title": "U.S. China–Trade War | Background, Tariffs, Trump, & Facts - Britannica",
-          "summary": "中国は2010年にレアアース輸出を大幅に制限し、戦略的資源として活用することで、先端産業や防衛産業で依存度の高い米国を含む諸国に圧力をかけました。この措置は米中貿易戦争の背景要因となり、各国がレアアース調達先の多様化を急速に進めるきっかけとなりました。",
-          "source": "貿易・資源メディア",
-          "source_type": "media",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ENHNUb0d2Umx1bzduOFZMbEJLMUpFUXUyLVpYZHE5UElSbmY0SktwZ3JuWUx6RlRuUVZEWjg2cnZuenJvcmxIaVNXa0tneVFtVVJMc0xFS3dsZTcxMUdIRw?oc=5",
-          "added_at": "2026-12-20 19:38:54"
-        },
-        {
-          "uid": "c1226eff23ce",
-          "date": "2026-10-19",
-          "title": "Intersecting trade controls: the evolving Asia-Pacific landscape - Global Investigations Review",
-          "summary": "申し訳ございませんが、記事の具体的な内容が提供されていないため、要約することができません。タイトルのみからは、アジア太平洋地域における貿易管理の進展に関する一般的な内容であることは推測できますが、「中国レアアース輸出管理」に関連する具体的な情報を抽出することはできません。記事本文の提供をお願いします。",
-          "source": "中国商務省（MOFCOM）",
-          "source_type": "china",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVm02dFdwUmNCWGJzOFlBTjFER0dzSXRtUmotWl8wN2pJWGNndl9uMlNzbXcwWS1uRm16Sk1OZ1pvU3NIamRwTXdqZ3FnSjI2VnJMdkhVOFc4SmhmRHBxaHhnQ2JEZU1CeXVsSGRPd0xzaGJMUG5RYnk5YjZIOVlhaUlvb0xRemh6Unl6bjNQOHloRWdfT0IxME9MUUR4WklDMW9BYUdXcFJvREJPZEVHZ0k0TlVRalNnYW1IcUpTcDA0MUxqZHdiQXFQOUpwOEZDcE4wTDVoVGZNZ2I2Q3FjZ085NURValgtcDI3YWRfVGtjZWs?oc=5",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "00b9ba806e6e",
-          "date": "2026-10-08",
-          "title": "US critical minerals stockpile risks driving up prices, defence groups warn - Financial Times",
-          "summary": "米国の防衛関連団体は、国防備蓄用のレアアース等重要鉱物の調達が市場価格を押し上げるリスクを警告しており、中国がレアアース輸出を管理・制限する中で米国の調達競争が価格高騰につながる懸念が生じている。これは米国が中国への依存を減らそうとする一方で、グローバル市場での調達難と価格上昇圧力が同時に発生する矛盾した状況を示している。",
-          "source": "トランプ政権",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVNEZWh1dkFVQ3JnanVScHpkWTZnTnBuenYycDFjdGxwbF82ZklBM05uTDU1LXM3dWZWdzBMTE5lR0lIcTljOHZIQ0ROWXZFSUozb0NLbVFwRWxvUF9xa1NFQVRzUkNaUEV4WkpCWjBQY2VySS1NZUVmeXZOOUE0Q1lYNmU?oc=5",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "4979d266254f",
-          "date": "2026-10-09",
-          "title": "US critical minerals stockpile could drive prices higher, industry warns - Mining.com.au",
-          "summary": "米国が重要鉱物の備蓄を増加させる場合、市場への買い入れが価格上昇を招く可能性があり、これは中国が支配するレアアース市場において、備蓄戦略が価格変動と供給競争に影響を与える重要な要因となることを示唆している。",
-          "source": "トランプ政権",
-          "source_type": "politician",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHVXbV9nV05YMjVxbExNNzhVQlIydzJvZ1VlREFVd0JQbTRqZUlVOERCY1VBbFF5eDFjS0FXOU5HUnBvekFhc2tQYzJ5SUpIWmdVZUQyMnF1T0hWODRyb2F4MDE4by1UZkpoTURzcGl3UWk1WlBVYUpMSmJTVUxSbTlkdm9mZnJNNnRINGcxbm9TSEpoM2RWYl9n?oc=5",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "4581980876c6",
-          "date": "2026-12-19",
-          "title": "Connected Vehicle Security Act: China Rare Earth Impact - Rare Earth Exchanges",
-          "summary": "中国のレアアース輸出管理に関連して、米国の接続車両セキュリティ法がレアアース産業に影響を与えると考えられており、中国がレアアース供給を戦略的に制限する可能性が高まっている。この法律による規制強化により、中国レアアースへの依存度が高い産業は調達リスクの増加に直面することになる。",
-          "source": "米議会",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zc3NRN3JPcUtvRUlBNHd3YTFSRVlhWnp5WWhtZU02Q1VrR1FrM0pKUEF2Y3QtTFdqMFI4Q29HRjJDRjBBNXhTd3dJUjdIRlR0VDJMdjhxdnRDZ3NBMUcwb0dyZDM0OVpBOVVWdEZLbmlqeTZZdnVwZTJ1bTdBUQ?oc=5",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "79e6a292ec72",
-          "date": "2026-12-15",
-          "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price? - WPEC",
-          "summary": "申し訳ありませんが、記事の具体的な内容が提供されていないため、「中国レアアース輸出管理」に関する文脈での正確な要約ができません。記事の本文内容をご提供いただければ、要約させていただきます。",
-          "source": "米議会",
-          "source_type": "official",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb3VtWGhGeEo4WXlNdHhaMlp4VktnYXhSUzllR3RfYVh5ekN3Q2RYSFR2RlRtY2pxZ2s3MmRacWlvTkJCN1ZReHJyczNwUmdRWUtUdGwyQmFmNFlCRF9VYTNDMnVRams4Q3RucW44VlZzY05zUGZKM191aU5Ob2pyaElfNTlFajVUNDk4TWx3ME5HQmszcU5mUExiTlNJckVEMTIxRERrWktJUzVOQnplOFRjX1RZNlRSUzJlMzNfeGZLUU0xVE1EZlA0enh1M1FfM0lzSFZkTWc?oc=5",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "e6462ac9a65a",
-          "date": "2026-10-13",
-          "title": "Heavy Rare Earth Prices China vs Western Markets 2025 - Rare Earth Exchanges",
-          "summary": "2025年における重希土類価格は、中国市場と西側市場で大きな乖離を示しており、中国による希土類輸出管理政策が国内価格と国際価格の格差を拡大させています。この価格差は、中国が戦略的資源として希土類の輸出規制を継続していることを反映しています。",
-          "source": "業界団体",
-          "source_type": "industry",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaTJ6R0JOaEJKU0gwbFpYZFJ2bGpYS2FQN29uZW4zNTJUTll4WC1OMFRwWGQ0T2gwbHVyU1U0VzUyU2RZeEN0TmpvVTg1Mm5CakRBaXNpcWRYbmU3X2s1QUdyM2dWQTJ6djBfdTJ4N21uaWRTTFdtNm1oRUFkQVNwZzJhRQ?oc=5",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "a0d61e44a4e7",
-          "date": "2026-12-19",
-          "title": "After Nvidia, Washington must close the next China AI loophole",
-          "summary": "アメリカが中国へのAI技術輸出を制限する一方で、中国のAI開発を抑制するには、レアアースなどの重要鉱物の輸出管理と同様に、AI関連技術の輸出ルール強化が必要である。Washington政策立案者は、中国製AI脅威への対抗と同じ力で、アメリカ企業によるAI技術の対中輸出に対する規制を整備すべきである。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/opinion/technology/6288741-microsoft-china-ai-risk/",
-          "added_at": "2026-12-20 03:10:44"
-        },
-        {
-          "uid": "07ccfae5d6b6",
-          "date": "2026-10-14",
-          "title": "China's rare earth leverage has an expiration date: November 10. Here's what Beijing is deciding - FXStreet",
-          "summary": "中国は11月10日を期限として、レアアースの輸出管理政策について重要な決定を迫られており、この期限がベイジンの地政学的影響力の有効性を左右する転換点となっている。",
-          "source": "中国商務省（MOFCOM）",
-          "source_type": "china",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYmNtV3ViTExOWDVWQ016M0VSQjJ6TXFEbFU3blh2bVdNdnZBQmUwOW1wSndZYkRoQ09IQmRqam9IdFF2OTFkcl9GZmQ4WW03QW9PS3FfTzZuNGw3dlZqUzlqQjBCaDduc3h0TWhBSEhpa0ZQLXdoOWNscnFLVS1lMmxtcHlyNVA1Ukp1RWRxb3d6dVJpamx1a0FrNlp4WXNHRzc5VDZSR0IwU0NlYTlfQW5RVVlBeldHaDhONWUyRTZENEhoYWphQml3TVlIazBYX2h3N0NB?oc=5",
-          "added_at": "2026-12-19 19:31:32"
         }
       ]
     },
@@ -6041,8 +6041,18 @@
       "description": "下院中国特別委員会・運輸長官等の政権高官・議会が、自動車メーカー個社の中国企業との提携・技術供与を名指しで批判する動きを追跡（2026年9月フォード事案を契機に新設）",
       "color": "#8e2de2",
       "icon": "🚨",
-      "last_checked": "2026-12-25 21:00:03",
+      "last_checked": "2026-12-26 04:38:59",
       "items": [
+        {
+          "uid": "691549f557a8",
+          "date": "2026-11-18",
+          "title": "House China committee asks Mercedes-Benz to detail its ties to BAIC, Li Shufu and Chinese tech partners by Dec. 1 - MLQ.ai",
+          "summary": "米国下院中国委員会がメルセデス・ベンツに対し、中国自動車大手BYDの親会社BACやリー・シューフー会長、中国テク企業との関係を12月1日までに詳細に説明するよう求めた。",
+          "source": "下院中国特別委員会",
+          "source_type": "official",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVHl0LU9ZeXFISFcyM2JwZVRvVndLVXloUWlkY0hqOVV0eGRVbzZoRTlxdWY5WG8wdVJYNnN1X01KV293cmJiS2FJbTl1djBZVUdMVWRiNElsNE9jcmdQVHRFdC1OREVBTHZQTUk1dnR2bUM5SzRBU0xGY2VrQWw5b21SMU5HdXU1QXF0M2xZM0k4amViY1A1d2IwTzE5YVNmZVNKbUYzbTVOUXJMa0JlSDJsai1XazNRcTJrd3piVElFdlpPR2pzWGtkbmw?oc=5",
+          "added_at": "2026-12-26 04:38:57"
+        },
         {
           "uid": "f5fbf5c2baa6",
           "date": "2026-11-17",
@@ -8031,16 +8041,6 @@
           "source": "The Hill",
           "source_type": "media",
           "url": "https://thehill.com/opinion/congress-blog/politics/6269027-schumer-jeffries-democratic-agenda/",
-          "added_at": "2026-12-11 05:40:45"
-        },
-        {
-          "uid": "781b1a80f491",
-          "date": "2026-12-10",
-          "title": "US needs more firepower at sea to deter China — can the Navy deliver?",
-          "summary": "米国は中国抑止のための海軍力強化が必要とされているが、現在の造船能力では十分な対応が困難な状況にあります。",
-          "source": "The Hill",
-          "source_type": "media",
-          "url": "https://thehill.com/opinion/national-security/6268343-us-needs-more-firepower-at-sea-to-deter-china-can-the-navy-deliver/",
           "added_at": "2026-12-11 05:40:45"
         }
       ]
