@@ -30,6 +30,8 @@ except ImportError as e:
     print(f"[ERROR] 必要なパッケージが不足: {e}")
     sys.exit(1)
 
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY, WORLDNEWS_API_KEY
 except ImportError:
@@ -40,7 +42,7 @@ BASE     = Path(__file__).parent
 DATA_DIR = BASE / "docs" / "data"
 OUT_JSON = DATA_DIR / "midterm_latest.json"
 JST      = timezone(timedelta(hours=9))
-MODEL    = "claude-haiku-4-5-20251001"
+MODEL    = "claude-haiku-5-5"
 
 # ── 2026年各州プライマリー日程（固定カレンダー） ───────────────────────────────
 # format: (date_iso, state_code, state_name, chambers, description)
@@ -197,10 +199,10 @@ Rules:
 """
     try:
         msg = client.messages.create(
-            model=MODEL, max_tokens=3500,
+            model=MODEL, max_tokens=8000, output_config=LOW_EFFORT,
             messages=[{"role": "user", "content": prompt}],
         )
-        raw = msg.content[0].text.strip()
+        raw = response_text(msg)
         raw = re.sub(r"```json\s*", "", raw)
         raw = re.sub(r"```\s*", "", raw)
         return json.loads(raw)

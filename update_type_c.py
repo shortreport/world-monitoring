@@ -26,6 +26,8 @@ if hasattr(sys.stderr, "buffer"):
 
 import anthropic
 
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY
     os.environ.setdefault("ANTHROPIC_API_KEY", ANTHROPIC_API_KEY)
@@ -38,7 +40,7 @@ DATA_DIR = BASE / "docs" / "data"
 DB_DIR   = BASE / "db"
 JST      = timezone(timedelta(hours=9))
 
-MODEL    = "claude-haiku-4-5-20251001"
+MODEL    = "claude-haiku-5-5"
 client   = anthropic.Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY",""))
 
 now_jst  = datetime.now(JST)
@@ -97,9 +99,9 @@ def update_trump():
         prompt = ("以下の英文リストを自然な日本語に翻訳してください。"
                   "箇条書き形式を維持し、JSONリスト（文字列のリスト）で返してください。\n"
                   + json.dumps(texts, ensure_ascii=False))
-        resp = client.messages.create(model=MODEL, max_tokens=2048,
+        resp = client.messages.create(model=MODEL, max_tokens=6000, output_config=LOW_EFFORT,
             messages=[{"role": "user", "content": prompt}])
-        raw = resp.content[0].text.strip()
+        raw = response_text(resp, default="")
         m = re.search(r'\[.*?\]', raw, re.DOTALL)
         if m:
             try:

@@ -34,6 +34,8 @@ if hasattr(sys.stderr, "reconfigure"):
 
 import anthropic
 
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY
 except ImportError:
@@ -45,7 +47,7 @@ OUT_EN       = BASE_DIR / "docs" / "en" / "trump.html"
 OUT_EN_JSON  = BASE_DIR / "db" / "north america" / "trump_en_latest.json"
 OUT_JA_JSON  = BASE_DIR / "db" / "north america" / "trump_latest.json"
 
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-haiku-5-5"
 
 TODAY     = datetime.now(timezone.utc).date()
 YESTERDAY = TODAY - timedelta(days=1)
@@ -130,10 +132,10 @@ Wire-service style rules:
   cabinet up to 5 (lead with name) / japan_impact up to 5 (lead with [CATEGORY])
 """
     resp = client.messages.create(
-        model=MODEL, max_tokens=8000, system=EN_SYSTEM,
+        model=MODEL, max_tokens=16000, system=EN_SYSTEM, output_config=LOW_EFFORT,
         messages=[{"role": "user", "content": prompt}],
     )
-    raw = resp.content[0].text.strip()
+    raw = response_text(resp)
     raw = re.sub(r'^```(?:json)?\s*\n?', '', raw)
     raw = re.sub(r'\n?```\s*$', '', raw)
     try:
@@ -448,10 +450,10 @@ def translate_to_japanese(en_data: dict) -> dict:
             + json.dumps(texts, ensure_ascii=False, indent=2)
         )
         resp = client.messages.create(
-            model=MODEL, max_tokens=2000, system=JA_SYSTEM,
+            model=MODEL, max_tokens=6000, system=JA_SYSTEM, output_config=LOW_EFFORT,
             messages=[{"role": "user", "content": prompt}],
         )
-        raw = resp.content[0].text.strip()
+        raw = response_text(resp, default="")
         raw = re.sub(r'^```(?:json)?\s*\n?', '', raw)
         raw = re.sub(r'\n?```\s*$', '', raw)
 

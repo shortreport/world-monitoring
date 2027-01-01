@@ -81,6 +81,8 @@ except ImportError:
     TRANSCRIPT_OK = False
 
 # ── API キー ─────────────────────────────────────────────────────────────────
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY, WORLDNEWS_API_KEY
 except ImportError:
@@ -99,7 +101,7 @@ DATE_TO    = datetime.now(timezone.utc)
 DATE_RANGE = f"{YESTERDAY} ~ {TODAY}"
 
 # Claude モデル（要約用）
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-haiku-5-5"
 
 # ホワイトハウス公式 YouTube チャンネル ID（@WhiteHouse）
 WH_YT_CHANNEL = "UCYxRlFDqcWM4y7FfpiAN3KQ"
@@ -599,11 +601,12 @@ YouTube 動画のトランスクリプトに基づく詳細な内容要約。
 
     resp = client.messages.create(
         model=MODEL,
-        max_tokens=6000,
+        max_tokens=10000,
+        output_config=LOW_EFFORT,
         system=SYSTEM,
         messages=[{"role": "user", "content": prompt}],
     )
-    return resp.content[0].text
+    return response_text(resp)
 
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -657,12 +660,13 @@ def summarize_structured(items: list[dict]) -> dict:
 
     resp = client.messages.create(
         model=MODEL,
-        max_tokens=8000,
+        max_tokens=16000,
+        output_config=LOW_EFFORT,
         system=SYSTEM_STRUCTURED,
         messages=[{"role": "user", "content": prompt}],
     )
 
-    raw = resp.content[0].text.strip()
+    raw = response_text(resp, default="")
     # コードブロックが付いていた場合は除去
     raw = re.sub(r'^```(?:json)?\s*\n?', '', raw)
     raw = re.sub(r'\n?```\s*$',          '', raw)

@@ -30,6 +30,8 @@ if hasattr(sys.stderr, "reconfigure"):
 
 import anthropic
 
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY
 except ImportError:
@@ -41,7 +43,7 @@ THEME_JSON    = BASE_DIR / "docs" / "data" / "theme_latest.json"
 OUT_EN        = BASE_DIR / "docs" / "en" / "theme.html"
 EN_CACHE_JSON = BASE_DIR / "db" / "theme_en_cache.json"
 
-MODEL         = "claude-haiku-4-5-20251001"
+MODEL         = "claude-haiku-5-5"
 CUTOFF_DAYS   = 7   # show items from the last N days
 NEW_BADGE_DAYS = 3  # mark items as NEW within this many days
 
@@ -118,10 +120,10 @@ def _translate_batch(texts: list[str], label: str) -> list[str]:
         + json.dumps(texts, ensure_ascii=False, indent=2)
     )
     resp = client.messages.create(
-        model=MODEL, max_tokens=4000, system=EN_TRANSLATE_SYSTEM,
+        model=MODEL, max_tokens=10000, system=EN_TRANSLATE_SYSTEM, output_config=LOW_EFFORT,
         messages=[{"role": "user", "content": prompt}],
     )
-    raw = resp.content[0].text.strip()
+    raw = response_text(resp, default="")
     raw = re.sub(r'^```(?:json)?\s*\n?', '', raw)
     raw = re.sub(r'\n?```\s*$', '', raw)
     try:

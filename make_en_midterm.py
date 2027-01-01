@@ -9,12 +9,14 @@ import re
 import os
 import anthropic
 
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY
 except ImportError:
     ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
 
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-haiku-5-5"
 
 # ── Helper: detect Japanese characters ──────────────────────────────────────
 def has_japanese(text):
@@ -28,7 +30,8 @@ def translate_batch(texts, client):
     joined = sep.join(texts)
     msg = client.messages.create(
         model=MODEL,
-        max_tokens=8000,
+        max_tokens=16000,
+        output_config=LOW_EFFORT,
         messages=[{
             "role": "user",
             "content": (
@@ -42,7 +45,9 @@ def translate_batch(texts, client):
             )
         }]
     )
-    result = msg.content[0].text.strip()
+    result = response_text(msg, default="")
+    if not result:
+        return texts
     parts = result.split("|||NEXT|||")
     # Pad if Haiku returned fewer items
     while len(parts) < len(texts):

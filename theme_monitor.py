@@ -51,6 +51,8 @@ except ImportError as e:
     sys.exit(1)
 
 # ── API キー ─────────────────────────────────────────────────────────────────
+from claude_text import LOW_EFFORT, response_text
+
 try:
     from api_config import ANTHROPIC_API_KEY, WORLDNEWS_API_KEY
 except ImportError:
@@ -60,7 +62,7 @@ except ImportError:
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # 設定
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-MODEL            = "claude-haiku-4-5-20251001"
+MODEL            = "claude-haiku-5-5"
 THEME_JSON_PATH  = Path(__file__).parent / "docs" / "data" / "theme_latest.json"
 MAX_ITEMS        = 200   # 1テーマあたりの最大保持件数
 MAX_AGE_DAYS     = 90    # この日数より古い記事は収集しない
@@ -656,24 +658,39 @@ def fetch_rss(feed_url: str, keywords: Optional[list[str]], max_items: int = 10)
 # 3. Claude 要約（1件）
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+def _is_headline_only(title: str, content: str) -> bool:
+    """本文が見出しの繰り返しだけか（Google News の RSS など）"""
+    extra = set(re.findall(r"\w+", content.lower())) - set(re.findall(r"\w+", title.lower()))
+    return len(extra) < 8
+
+
 def summarize_item(title: str, content: str, theme_name: str) -> str:
     """タイトル＋本文を日本語 1〜2 文に要約"""
     if not ANTHROPIC_API_KEY:
         return (content[:200] + "…") if len(content) > 200 else content
     client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
-    prompt = (
-        f"以下の記事を「{theme_name}」に関する文脈で日本語 1〜2 文に要約してください。\n"
-        "要点を具体的に述べ、前置きなしで直接要約を出力してください。\n\n"
-        f"タイトル: {title}\n"
-        f"内容: {content[:1200]}"
-    )
+    if _is_headline_only(title, content):
+        prompt = (
+            "次のニュース見出しを、自然な日本語の一文に翻訳してください。"
+            "媒体名は省き、翻訳だけを出力してください。\n\n"
+            f"{title}"
+        )
+    else:
+        prompt = (
+            f"以下の記事を「{theme_name}」に関する文脈で日本語 1〜2 文に要約してください。\n"
+            "要点を具体的に述べ、前置きなしで直接要約を出力してください。\n\n"
+            f"タイトル: {title}\n"
+            f"内容: {content[:1200]}"
+        )
     try:
         resp = client.messages.create(
             model=MODEL,
-            max_tokens=250,
+            max_tokens=2000,
+            output_config=LOW_EFFORT,
             messages=[{"role": "user", "content": prompt}],
         )
-        return resp.content[0].text.strip()
+        # 空行の後に注釈が付くことがあるため、最初の段落だけ使う
+        return response_text(resp).split("\n\n")[0].strip()
     except Exception as e:
         logger.warning("summarize_item error: %s", e)
         return (content[:200] + "…") if len(content) > 200 else content
