@@ -390,7 +390,6 @@ body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica N
 </header>
 <nav class="page-nav">
   <a href="index.html"><span class="nav-icon">🏠</span>Home</a>
-  <a href="intelligence.html"><span class="nav-icon">📋</span>Intelligence</a>
   <a href="trump.html"><span class="nav-icon">🇺🇸</span>US / Trump</a>
   <a href="theme.html" class="active"><span class="nav-icon">🔎</span>Themes</a>
   <a href="midterm.html"><span class="nav-icon">🗳️</span>US Midterms</a>

@@ -325,7 +325,6 @@ def make_pdf(sections: list[dict], output: Path):
 NAV = """\
 <nav class="page-nav">
   <a href="index.html"><span class="nav-icon">🏠</span>ホーム</a>
-  <a href="mail.html"><span class="nav-icon">📧</span>メール要約</a>
   <a href="trump.html"><span class="nav-icon">🇺🇸</span>USトランプ</a>
   <a href="theme.html"><span class="nav-icon">🔎</span>個別テーマ</a>
   <a href="summary.html" class="active"><span class="nav-icon">📋</span>エグゼクティブ・サマリー</a>

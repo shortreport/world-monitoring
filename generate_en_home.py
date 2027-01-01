@@ -250,7 +250,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Ne
 
 NAV_PAGES = [
     ("index.html",        "🏠", "Home",          "home",          False),
-    ("intelligence.html", "📋", "Intelligence",  "intelligence",  False),
     ("trump.html",        "🇺🇸", "US / Trump",   "trump",         False),
     ("theme.html",        "🔎", "Themes",         "theme",         False),
     ("midterm.html",      "🗳️", "US Midterms",   "midterm",       False),
