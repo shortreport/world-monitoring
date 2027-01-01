@@ -2,8 +2,8 @@ name: Update Theme Pages (B+C)
 
 on:
   schedule:
-    # 14:00 JST = 05:00 UTC / 23:00 JST = 14:00 UTC
-    - cron: '0 5,14 * * *'
+    # 1日1回 23:00 JST = 14:00 UTC（GitHub の都合で数時間遅れることがある）
+    - cron: '0 14 * * *'
   workflow_dispatch:
 
 permissions:

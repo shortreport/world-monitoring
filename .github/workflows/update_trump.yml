@@ -2,8 +2,8 @@ name: Update Trump Pages (B+C)
 
 on:
   schedule:
-    # 13:30 JST = 04:30 UTC / 22:30 JST = 13:30 UTC
-    - cron: '30 4,13 * * *'
+    # 1日1回 22:30 JST = 13:30 UTC（GitHub の都合で数時間遅れることがある）
+    - cron: '30 13 * * *'
   workflow_dispatch:
 
 permissions:
