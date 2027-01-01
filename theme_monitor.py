@@ -664,7 +664,7 @@ def _is_headline_only(title: str, content: str) -> bool:
     return len(extra) < 8
 
 
-def summarize_item(title: str, content: str, theme_name: str) -> str:
+def summarize_item(title: str, content: str) -> str:
     """タイトル＋本文を日本語 1〜2 文に要約"""
     if not ANTHROPIC_API_KEY:
         return (content[:200] + "…") if len(content) > 200 else content
@@ -677,7 +677,7 @@ def summarize_item(title: str, content: str, theme_name: str) -> str:
         )
     else:
         prompt = (
-            f"以下の記事を「{theme_name}」に関する文脈で日本語 1〜2 文に要約してください。\n"
+            "以下の記事を日本語 1〜2 文に要約してください。\n"
             "要点を具体的に述べ、前置きなしで直接要約を出力してください。\n\n"
             f"タイトル: {title}\n"
             f"内容: {content[:1200]}"
@@ -745,7 +745,7 @@ def collect_theme_items(theme: dict, existing_uids: set) -> list[dict]:
             continue   # 既知 → スキップ
 
         print(f"    [NEW] {item['title'][:65]}")
-        summary = summarize_item(item["title"], item["content"], theme["name"])
+        summary = summarize_item(item["title"], item["content"])
 
         new_items.append({
             "uid":         uid,
