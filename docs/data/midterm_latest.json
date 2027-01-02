@@ -1,59 +1,74 @@
 {
-  "generated_at": "2026-12-16T18:59:27.161812+09:00",
-  "article_count": 27,
+  "generated_at": "2027-01-02T11:58:10.385990+09:00",
+  "article_count": 23,
   "projections": {
     "senate": {
-      "r": 44,
-      "d": 56,
-      "tossup": 0
+      "r": 47,
+      "d": 51,
+      "tossup": 2
     },
     "house": {
-      "r": 215,
-      "d": 220,
-      "tossup": 0
+      "r": 190,
+      "d": 240,
+      "tossup": 5
     },
     "governor": {
       "r": 22,
-      "d": 14,
+      "d": 28,
       "tossup": 0
     }
   },
   "key_developments": [
-    "Democrats achieved a 15+ point swing in the House popular vote margin and won substantial majorities in both chambers of Congress, described as a 'blue tsunami' and second-largest swing out of power since WWII.",
-    "Democrats flipped nine GOP-held Senate seats, giving them a 56-44 majority with Mary Peltola defeating Dan Sullivan in Alaska.",
-    "Republicans face significant 2028 headwinds with Vice President Vance and Secretary of State Rubio trailing Democratic candidates by double digits in early presidential polling.",
-    "Wisconsin shifted from purple to blue state status following Democrats' 2026 midterm victory, with former Republican Gov. Tommy Thompson acknowledging the state's realignment.",
-    "Early 2028 presidential jockeying has begun with AOC deciding to run for Senate, Jon Ossoff leading Newsweek's power rankings, and Gov. Pritzker and Gov. Hobbs positioning themselves through strategic political investments."
+    "Democrats won majorities in both the Senate and House, with the House win described as the largest Democratic margin in 50 years.",
+    "Democrats now hold a majority of governors' offices after flipping six governorships, including Arizona's Katie Hobbs winning reelection.",
+    "Rep. Alexandria Ocasio-Cortez chose a Senate run over a 2028 presidential bid, reshuffling the 2028 Democratic field, with Sen. Jon Ossoff moving to the top of Newsweek's rankings.",
+    "Sen.-elect Abdul El-Sayed of Michigan leads the Democratic 2028 field among college students in an Axios/Generation Lab poll.",
+    "Gov. Gavin Newsom leaves office January 4, 2027 as a term-limited governor, while Gov. JB Pritzker spent over $40 million supporting Democrats in the midterms."
   ],
   "key_races": {
     "senate": [
       {
-        "state": "AK",
-        "incumbent": "Dan Sullivan (R)",
+        "state": "GA",
+        "incumbent": "Jon Ossoff (D)",
         "party": "D",
         "rating": "safe-d",
-        "label": "Alaska",
-        "note": "Mary Peltola defeated two-term Republican incumbent Sullivan, giving Democrats a 56-44 Senate majority."
-      }
-    ],
-    "house": [
+        "label": "GA Senate",
+        "note": "Ossoff reclaimed the top spot in Newsweek's 2028 Presidential Power Rankings after AOC's Senate decision reshaped the Democratic field."
+      },
       {
-        "state": "WI",
-        "incumbent": "Multiple",
+        "state": "MI",
+        "incumbent": "Abdul El-Sayed (D)",
         "party": "D",
-        "rating": "likely-d",
-        "label": "Wisconsin Districts",
-        "note": "Wisconsin flipped from purple to blue state in 2026 midterms, with former Republican Gov. Tommy Thompson confirming the state's realignment."
+        "rating": "safe-d",
+        "label": "MI Senate (Sen.-elect)",
+        "note": "El-Sayed won the Michigan Senate race and is now the top Democratic choice among college students for 2028 in an Axios/Generation Lab poll."
       }
     ],
+    "house": [],
     "governor": [
       {
         "state": "AZ",
         "incumbent": "Katie Hobbs (D)",
         "party": "D",
+        "rating": "likely-d",
+        "label": "AZ Governor",
+        "note": "Hobbs won reelection in a battleground state and was chosen to lead the Democratic Governors' election efforts for 2027."
+      },
+      {
+        "state": "IL",
+        "incumbent": "JB Pritzker (D)",
+        "party": "D",
         "rating": "safe-d",
-        "label": "Arizona",
-        "note": "Gov. Hobbs won reelection in battleground state and was chosen to lead national Democratic governors' election efforts."
+        "label": "IL Governor",
+        "note": "Pritzker spent more than $40 million on Democratic midterm efforts, including $4.3 million of his own money for state parties."
+      },
+      {
+        "state": "CA",
+        "incumbent": "Gavin Newsom (D)",
+        "party": "D",
+        "rating": "safe-d",
+        "label": "CA Governor (term ends Jan. 4, 2027)",
+        "note": "Term-limited Newsom leaves office January 4, 2027 and has said he will decide on a 2028 presidential run in the next few months."
       }
     ]
   },
